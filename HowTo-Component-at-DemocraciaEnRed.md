@@ -63,4 +63,4 @@ The use of components for both the client and server the only requirement is to 
 
 Examples of this are:
 
-* [regexps](https://github.com/democraciaenred/app/tree/development/lib/regepxs)
+* [regexps](https://github.com/DemocraciaEnRed/app/tree/development/lib/regexps)
