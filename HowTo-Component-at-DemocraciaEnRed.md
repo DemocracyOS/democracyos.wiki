@@ -1,6 +1,6 @@
-A component is basically a piece of code that is reusable and / or detachable. Intentionally, initially developed components are coupled to the application, but always intended to be reused. Any component that is detachable will, in time, be decoupled from *DemocraciaEnRed* and developed in parallel.
+A component is basically a piece of code that is reusable and / or detachable. Intentionally, all developed components are initially coupled to the main application. Any component that is detachable will, in time, be decoupled from *DemocraciaEnRed* and developed in parallel.
 
-To sum up, a component can be a Class, a lib built on top of a bunch of classes, a simple function helper, an asset, a collection of assets, and more...
+To sum up, a component anything from class definition to a lib built on top of a bunch of classes, a simple function helper or an asset or even a collection of assets, and more...
 
 There are three types of components at *DemocraciaEnRed*:
 
