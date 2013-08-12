@@ -2,7 +2,7 @@ A component is basically a piece of code that is reusable and / or detachable. I
 
 To sum up, a component is anything from class definition to a lib built on top of a bunch of classes, a simple function helper or an asset or even a collection of assets, and more...
 
-There are three types of components at *DemocraciaEnRed*:
+There are three types of components at *DemocracyOS*:
 
 * Those intended to work for server only.
 * Those intended to work for client only.
@@ -10,7 +10,7 @@ There are three types of components at *DemocraciaEnRed*:
 
 ## Components for server only
 
-Server side components are also called node modules since all backend at *DemocraciaEnRed* is run with [NodeJS](http://nodejs.org).
+Server side components are also called node modules since all backend at *DemocracyOS* is run with [NodeJS](http://nodejs.org).
 
 The minimum structure a module **must** have is:
 
