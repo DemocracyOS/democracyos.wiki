@@ -1,8 +1,8 @@
-A component is basically a piece of code that is reusable and / or detachable. Intentionally, all developed components are initially coupled to the main application. Any component that is detachable will, in time, be decoupled from *DemocraciaEnRed* and developed in parallel.
+A component is basically a piece of code that is reusable and / or detachable. Intentionally, all developed components are initially coupled to the main application. Any component that is detachable will, in time, be decoupled from **DemocracyOS** and developed in parallel.
 
 To sum up, a component is anything from class definition to a lib built on top of a bunch of classes, a simple function helper or an asset or even a collection of assets, and more...
 
-There are three types of components at *DemocracyOS*:
+There are three types of components at **DemocracyOS**:
 
 * Those intended to work for server only.
 * Those intended to work for client only.
@@ -10,7 +10,7 @@ There are three types of components at *DemocracyOS*:
 
 ## Components for server only
 
-Server side components are also called node modules since all backend at *DemocracyOS* is run with [NodeJS](http://nodejs.org).
+Server side components are also called node modules since all backend at **DemocracyOS** runs in [NodeJS](http://nodejs.org).
 
 The minimum structure a module **must** have is:
 
@@ -49,7 +49,7 @@ $ ls
     index.js
 ```
 
-Which will create also `.gitignore`, `Makefile`, `History.md` and `Makefile` files.
+Which will also create `.gitignore`, `Makefile`, `History.md` and `Makefile` files.
 
 Examples are:
 
@@ -59,7 +59,7 @@ Examples are:
 
 ## Components for both server and client
 
-The use of components for both the client and server the only requirement is to have an `index.js` in combination of a descriptor file `component.json` naming as its main script the same `index.js` used on the server. The key with this type of components is to have common code written once and shared without restrictions.
+The use of components for both the client and server meet the only requirement of having an `index.js` in combination of a descriptor file `component.json` naming as its main script the same `index.js` used on the server. The key with this type of components is to have common code written once and shared without restrictions.
 
 Examples of this are:
 
