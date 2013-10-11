@@ -6,4 +6,4 @@ After writing your new code and adding your config values to `config/development
 2. Update `config/env.json` so when running on non-local environments the values are obtained from environment variables. Environment variables name should be the same as the config variable name but in ALL_CAPS. Follow the examples in that file.
 3. Add those value to env vars in your running environments so your new code works.
 
-*DemocracyOS developers* should update all of these.
+### *DemocracyOS developers* should update [all of these](https://github.com/DemocracyOS/app/wiki/DemocracyOS-environments).
