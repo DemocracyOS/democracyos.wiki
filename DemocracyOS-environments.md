@@ -1,11 +1,17 @@
-## Production
+### Production
+
 Heroku app name: democracyos-pdr
-URL: democraciaos.partidodelared.org
 
-## Demo
+URL: http://democraciaos.partidodelared.org
+
+### Demo
+
 Heroku app name: democraciaenred
-URL: democraciaenred.org
 
-## Staging
+URL: http://democraciaenred.org
+
+### Staging
+
 Heroku app name: democraciaos-test
-URL: democraciaos-test.herokuapp.com
+
+URL: http://democraciaos-test.herokuapp.com
