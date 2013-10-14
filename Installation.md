@@ -1,3 +1,8 @@
+## Requirements
+* [MongoDB](http://www.mongodb.org/downloads)
+* [NodeJS & NPM](http://nodejs.org/download)
+* [Component](http://github.com/component/component/wiki) `npm install -g component`
+
 ### For Unix Users
 1. Fork and/or clone or even just download this repository.
 2. Set your configuration keys for twitter and facebook on `./config` (Check out documentation below).
