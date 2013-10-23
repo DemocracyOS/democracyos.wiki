@@ -1,14 +1,12 @@
 ### Production
 
-Heroku app name: democracyos-pdr
-
-URL: http://democraciaos.partidodelared.org
-
-### Demo
-
 Heroku app name: democraciaenred
 
 URL: http://democraciaenred.org
+
+### Deprecated production
+
+Heroku app name: democracyos-pdr
 
 ### Staging
 
