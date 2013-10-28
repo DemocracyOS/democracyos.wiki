@@ -45,21 +45,15 @@ In order to install a production instance of this applications, you need to:
 3. Then set the following configuration variables:
 
 
-### Heroku Settings
+### Heroku-like or git-powered deploy platform settings
 In order to install this application you shoud set the following config services:
 
 #### MongoDB
 * MONGOHQ_URL: MongoDB add-on database url
 
-#### Facebook Auth
-* FB_CLIENT_ID: Facebook application `ClientId`.
-* FB_CLIENT_SECRET: Facebok application `ClientSecret`.
-* FB_CALLBACK: Facebook application callback url. Eg: `http://yourdomain.org/auth/facebook/callback`
-
-#### Twitter Auth
-* TW_CONSUMER_KEY: Twitter application `ConsumerKey`.
-* TW_CONSUMER_SECRET: Twitter application `ConsumerSecret`.
-* TW_CALLBACK: Twitter application callback url. Eg: `http://yourdomain.org/auth/twitter/callback`
+#### Basic Auth
+* BASIC_USERNAME: Username for basic auth.
+* BASI_PASSWORD: Password for basic auth.
 
 #### Mandrill Configuration
 * MANDRILL_MAILER_KEY: Mandrill's API key. Eg: `klomFRs7MWASlosCa2q6Y`
