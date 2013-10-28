@@ -22,17 +22,10 @@ In order to install a development instance of this applications, you need to:
 2. Set `NODE_ENV` environment variable to `development`
 3. Then set the following configuration variables:
 
-#### Facebook Auth
-You'll need a Facebook application in order to log in with a Facebook user; add your private values to `/config/config.dev.json`.
-
-If you don't already have a Facebook application, you can create one free by going to http://developers.facebook.com and following [these easy steps](https://cloudup.com/c41pFaKcMBu).
-
-Keep in mind that using separate Facebook applications for different environments (development, testing, production) is usually recommended.
-
 ### Testing Settings
 In order to install a testing instance of this applications, you need to:
 
-1. `cp config.sample.json config.testing.json` into this very directory. 
+1. `cp config/sample.json config/testing.json` into this very directory. 
 2. Set `NODE_ENV` environment variable to `testing`
 3. Then set the following configuration variables:
 
@@ -40,13 +33,13 @@ In order to install a testing instance of this applications, you need to:
 ### Production Settings
 In order to install a production instance of this applications, you need to:
 
-1. `cp config.sample.json config.json` into this very directory. 
+1. `cp config/sample.json config/production.json` into this very directory. 
 2. Set `NODE_ENV` environment variable to `production`
 3. Then set the following configuration variables:
 
 
 ### Heroku-like or git-powered deploy platform settings
-In order to install this application you shoud set the following config services:
+In order to install this application you should set the following config services:
 
 #### MongoDB
 * MONGOHQ_URL: MongoDB add-on database url
