@@ -3,7 +3,7 @@ Welcome to the DemocracyOS development wiki!
 Here you'll find descriptions for open development efforts as well as some useful how-tos
 
 # About
-* [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments and config files)
+* [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files)
 
 # How-tos
 * [Install DemocracyOS](https://github.com/DemocracyOS/app/wiki/Installation)
