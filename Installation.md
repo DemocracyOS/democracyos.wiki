@@ -3,8 +3,8 @@
 * [NodeJS & NPM](http://nodejs.org/download)
 
 ### For Unix Users
-1. Fork and/or clone or even just download this repository.
-2. Run `make` from this project's path.
+1. **Downloading:** Fork and/or clone or even just download this repository.
+2. **Launching the application:** Run `make` from this project's path.
 
 ### For others
 1. **Downloading:** Fork and/or clone or even just download this repository.
