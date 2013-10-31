@@ -6,6 +6,6 @@ Follow this checklist whenever you need a new config value so the rest of us can
 2. Restart your app to get new `config` keys merged to your `config/<environment>.json` settings. (**Note:** `client` settings won't be merged)
 3. If needed, edit your `config/<environment>.json` file used or your environment settings for custom environment settings (non-default).
 4. If new `client` settings added (check `2.`) make sure your co-developers know they have to manually add those to their `config/<environment>.json` settings.
-5. Add those value to env vars in your running environments so your new code works.
+5. Add those values to `env vars` at your running environments so your new code works.
 
 ### *DemocracyOS developers* should update [all of these](https://github.com/DemocracyOS/app/wiki/DemocracyOS-environments).
