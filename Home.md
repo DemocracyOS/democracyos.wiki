@@ -2,15 +2,15 @@ Welcome to the DemocracyOS development wiki!
 
 Here you'll find descriptions for open development efforts as well as some useful how-tos
 
-# About
-* [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files)
-* [Config module](https://github.com/DemocracyOS/app/wiki/Config-module)
-
-# How-tos
+### How-tos
 * [Install DemocracyOS](https://github.com/DemocracyOS/app/wiki/Installation)
 * [Load fixtures](https://github.com/DemocracyOS/app/wiki/Load-fixtures)
 * [How to add configuration settings](https://github.com/DemocracyOS/app/wiki/How-to-add-configuration-settings)
 * [How to develop a Component for Democracy OS](https://github.com/DemocracyOS/app/wiki/How-to-Component-at-DemocracyOS)
 
-# Under Development
+### About
+* [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files)
+* [Config module](https://github.com/DemocracyOS/app/wiki/Config-module)
+
+### Under Development
 * [Notifications](https://github.com/DemocracyOS/app/wiki/Notifications)
