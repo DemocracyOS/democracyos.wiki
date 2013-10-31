@@ -1,4 +1,4 @@
-## Requirements
+### Requirements
 * [MongoDB](http://www.mongodb.org/downloads)
 * [NodeJS & NPM](http://nodejs.org/download)
 * [Component](http://github.com/component/component/wiki) `npm install -g component`
