@@ -11,6 +11,6 @@
 2. **Installing node dependencies:** Run `npm install` from this project's path.
 3. **Installing client dependencies and config:** Run `node ./bin/dos-install -c` from this project's path.
 4. **Building client's assets:** Run `node ./bin/dos-build` from this project's path. 
-5. **Launching the application:** Run `make run` or `NODE_PATH=. node app.js`. (**Note:** or just `export NODE_PATH=.` or `set NODE_PATH=.`
+5. **Launching the application:** Run `make run` or `NODE_PATH=. node app.js`. (**Note:** or just `export NODE_PATH=.` or `set NODE_PATH=.`)
 
 **Note:** Check [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files) and [Config module](https://github.com/DemocracyOS/app/wiki/Config-module) for more information about `config settings`.
