@@ -1,4 +1,4 @@
-This page is a collection of features DemocracyOS should add in the near time.
+This page is a collection of features DemocracyOS should add in the near future.
 
 ### F.A.Q
 Freaquently Answered Questions page listing some of the following:
