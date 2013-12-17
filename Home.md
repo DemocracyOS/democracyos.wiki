@@ -14,3 +14,6 @@ Here you'll find descriptions for open development efforts as well as some usefu
 
 ### Under Development
 * [Notifications](https://github.com/DemocracyOS/app/wiki/Notifications)
+
+### Potpourri
+* [Whish list & Must include](https://github.com/DemocracyOS/app/wiki/Wish-list-&-Must-include)
