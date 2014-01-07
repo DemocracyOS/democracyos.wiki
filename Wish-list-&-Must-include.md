@@ -1,6 +1,6 @@
 This page is a collection of features DemocracyOS should add in the near future.
 
-* Use JWT for authentication. Check this [reference](http://blog.auth0.com/2014/01/07/angularjs-authentication-with-cookies-vs-token/)
+* Use JWT for authentication. Check this [reference](http://blog.auth0.com/2014/01/07/angularjs-authentication-with-cookies-vs-token/).
 
 ### F.A.Q
 Freaquently Answered Questions page listing some of the following:
