@@ -16,7 +16,7 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [Notifications](https://github.com/DemocracyOS/app/wiki/Notifications)
 
 ### Migrating
-* [From 0.3.x to 0.4.x](https://github.com/DemocracyOS/app/wiki/Migrating-from-0-3-x-to-0-4-x)
+* [From 0.3.x to 0.4.x](https://github.com/DemocracyOS/app/wiki/Migrating-from-0.3.x-to-0.4.x)
 
 ### Potpourri
 * [Whish list & Must include](https://github.com/DemocracyOS/app/wiki/Wish-list-&-Must-include)
