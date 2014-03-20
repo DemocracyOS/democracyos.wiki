@@ -49,7 +49,7 @@ $ ls
     index.js
 ```
 
-Which will also create `.gitignore`, `Makefile`, `History.md` and `Makefile` files.
+Which will also create `.gitignore`, `Makefile`, and `History.md` files.
 
 Examples are:
 
