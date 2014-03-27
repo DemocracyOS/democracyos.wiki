@@ -1,0 +1,32 @@
+Releases must be performed from the master branch exclusively, so first thing to do should be:
+```
+git checkout master
+```
+Then create a new branch with a descriptive name of the release, like `fix/law-comments` or `add/some-new-feature
+```
+git checkout -b fix/some-feature
+```
+Commit new changes on that branch or merge with development branch and then update the `History.md` file with
+```
+git changelog --tag x.y.z
+```
+being `x.y.z` the version number.
+After that, use the same `x.y.z` to update the `package.json` and `component.json` placed at the project root and give a proper styling to `History.md` file (delete the branch merges lines and give the text more expressiveness. 
+Add these changes with `git add . -p` to review each line and then do a commit.
+Then merge this release branch into master:
+```
+git checkout master
+git merge -ff fix/some-feature
+git push
+```
+If you want to deploy to some environment, at this point do:
+```
+git push production master
+```
+Then take this new branch into development as well:
+```
+git checkout development
+git merge --no-ff fix/some-feature
+git push
+```
+And you're done.
