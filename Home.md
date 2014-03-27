@@ -7,6 +7,7 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [Load fixtures](https://github.com/DemocracyOS/app/wiki/Load-fixtures)
 * [How to add configuration settings](https://github.com/DemocracyOS/app/wiki/How-to-add-configuration-settings)
 * [How to develop a Component for Democracy OS](https://github.com/DemocracyOS/app/wiki/How-to-Component-at-DemocracyOS)
+* [How to deploy a new release](https://github.com/DemocracyOS/app/wiki/How-to-deploy-a-new-release)
 
 ### About
 * [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files)
