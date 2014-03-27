@@ -20,7 +20,7 @@ git release x.y.z
 Then merge this release branch into master:
 ```
 git checkout master
-git merge -ff fix/some-feature
+git merge --ff fix/some-feature
 git push
 ```
 If you want to deploy to some environment, at this point do:
