@@ -34,3 +34,5 @@ git merge --no-ff fix/some-feature
 git push
 ```
 And you're done.
+
+This release process was inspired by [this article](http://nvie.com/posts/a-successful-git-branching-model/). Kudos to [@nvie](http://twitter.com/nvie)
