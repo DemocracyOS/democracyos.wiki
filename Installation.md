@@ -2,6 +2,8 @@
 * [MongoDB](http://www.mongodb.org/downloads)
 * [NodeJS & NPM](http://nodejs.org/download)
 
+Note: On Ubuntu 13 and 14, install the package "node-legacy".
+
 ### For Unix Users
 1. **Downloading:** Fork and/or clone or even just download this repository.
 2. **Launching the application:** Run `make` from this project's path.
