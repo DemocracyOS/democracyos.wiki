@@ -1,7 +1,7 @@
 ### Requirements
 * [MongoDB](http://www.mongodb.org/downloads)
 * [NodeJS & NPM](http://nodejs.org/download)
-* [Git](http://git-scm.com/downloads) - If you're running OS/X or Unix you probably already have it. Run `git --version` in a terminal prompt to check. If you're on github and don't have `git`, you're doing it wrong.
+* [Git](http://git-scm.com/downloads) - If you're running OS/X or Unix you probably already have it. Run `git --version` in a terminal prompt to check. If you're on github and don't have `git`, [you're doing it wrong](http://knowyourmeme.com/memes/youre-doing-it-wrong).
 * [Make](http://www.gnu.org/software/make/) - Again, you probably already have this if not on Windows
 
 ####Notes:
