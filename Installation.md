@@ -6,7 +6,7 @@
 
 ##### Notes:
 * On Ubuntu 13 and 14, install the package "node-legacy" for NodeJS.
-* Running in a windows environment is not currently supported. If you know [docker](https://www.docker.io/) or [vagrant](http://www.vagrantup.com/) lend us a hand and PR a fix :)
+* Running in a windows environment is not currently supported. If you know [docker](https://www.docker.io/) or [vagrant](http://www.vagrantup.com/) lend us a hand and [PR](http://help.github.com/articles/using-pull-requests) a fix :)
 
 ## For Unix and OS/X developers
 1. **Downloading:** [Fork and/or clone](http://help.github.com/articles/fork-a-repo) or even just download this repository.
