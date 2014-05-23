@@ -16,5 +16,5 @@
 
 ## For a production server
 1. **Downloading:** [Fork and/or clone](http://help.github.com/articles/fork-a-repo) or even just download this repository.
-2. Configure your [environment varialbes](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files).
+2. Configure your [environment varialbes](https://github.com/DemocracyOS/app/wiki/Environment-variables).
 3. **Launching the application:** Set MongoDB as a service and run `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js` from the project's path on startup.
