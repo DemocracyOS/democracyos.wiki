@@ -10,9 +10,9 @@ Alternatively, settings are obtained from your OS's environment variables.
 * `LOCALE`: application i18n locale. Check [here](https://github.com/DemocracyOS/app/tree/master/lib/translations/lib) for available language files.
 * `LOGO`: URL to the top-left icon for your deployment
 * `MANDRILL_APIKEY`: your [Mandrill](http://mandrillapp.com) API key
-* `MANDRILL_FROM_EMAIL`: registration email sender's name (e.g.: no-reply@democracyos.org)
+* `MANDRILL_FROM_EMAIL`: registration email sender's name (e.g.: `no-reply@democracyos.org`)
 * `MANDRILL_FROM_NAME`: registration email sender's name
-* `MANDRILL_USERNAME`:   your@email.com
+* `MANDRILL_USERNAME`: `your@email.com`
 * `MONGO_URL`: full URL to your [MongoDB](http://www.mongodb.org/) storage solution
 * `NODE_ENV`: _development_ - name of the running environment. Learn more [here](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files)
 * `NODE_PATH`: path to the home of the running code. If running `node` from the project's home dir, then set to `.`
@@ -23,4 +23,11 @@ Alternatively, settings are obtained from your OS's environment variables.
 * `RSS_ENABLED`: _true/false_ - Whether the `/rss` route is enabled for notifying new `law`s being added to the platform.
 * `STAFF`: emails whose users are allowed to acces the `admin` section. For multiple users, separate emails by comas (e.g.: `"peter@server.com,jane@something.org"`)
 * `COMMENTS_PER_PAGE`: number of arguments (i.e.: comments) per page. `0` means no paging.
+
+
 The following environment settings are **optional**:
+* `SOCIALSHARE_DOMAIN`: domain for social network sharing.
+* `SOCIALSHARE_IMAGE`: URL to the social network card thumbnail. 200x200 px recommended.
+* `SOCIALSHARE_SITE_DESCRIPTION`: description for social network card.
+* `SOCIALSHARE_SITE_NAME`: site name for social network card.
+* `SOCIALSHARE_TWITTER_USERNAME`: twitter handle to redirect to when sharing in twitter
