@@ -24,10 +24,16 @@ Alternatively, settings are obtained from your OS's environment variables.
 * `STAFF`: emails whose users are allowed to acces the `admin` section. For multiple users, separate emails by comas (e.g.: `"peter@server.com,jane@something.org"`)
 * `COMMENTS_PER_PAGE`: number of arguments (i.e.: comments) per page. `0` means no paging.
 
-
 The following environment settings are **optional**:
 * `SOCIALSHARE_DOMAIN`: domain for social network sharing.
 * `SOCIALSHARE_IMAGE`: URL to the social network card thumbnail. 200x200 px recommended.
 * `SOCIALSHARE_SITE_DESCRIPTION`: description for social network card.
 * `SOCIALSHARE_SITE_NAME`: site name for social network card.
 * `SOCIALSHARE_TWITTER_USERNAME`: twitter handle to redirect to when sharing in twitter
+
+Introduced on `DemocracyOS v0.7.0`, more **optional** environment settings:
+* `FAQ_ENABLED`: `true` or `false`
+* `TERMS_OF_SERVICE_ENABLED`: `true` or `false`
+* `PRIVACY_POLICY_ENABLED`: `true` or `false`
+
+These are used to show (or not) a help page on each topic based on `faq.md`, `tos.md` and `pp.md` files located on each `help-*` component respectively (`help-faq`, `help-tos` and `help-pp`).
