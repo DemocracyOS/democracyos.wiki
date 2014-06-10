@@ -20,3 +20,19 @@ db.comments.find().forEach(function (c) {
 ```
 
 After this, the `score` will be set to corresponding number for each comment. And subsequent upvotes and downvotes will modify the `comment.score` field to reflect this new score.
+
+## law.$clauses.clauseName
+
+`clauseId` has been deprecated as an id is not always required, as well as the prefixed word `Clause:` for displaying each clause on the law's article.
+
+In order to rename each clauseId to clauseName in your database, run the following command at your MongoDB shell:
+
+```
+db.laws.find().forEach(function (law) {
+  law.clauses.forEach(function(c) {
+  	c.clauseName = c.clauseId;
+  	delete c.clauseId;
+  });
+  db.laws.update( { _id: law._id }, law);
+});
+```
