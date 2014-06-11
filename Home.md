@@ -3,7 +3,7 @@ Welcome to the DemocracyOS wiki!
 Here you'll find descriptions for open development efforts as well as some useful how-tos
 
 ### How-tos
-* [Install DemocracyOS](https://github.com/DemocracyOS/app/wiki/Installation)
+* [Install DemocracyOS](https://github.com/DemocracyOS/app/wiki/Installation) (start here!)
 * [How to add configuration settings](https://github.com/DemocracyOS/app/wiki/How-to-add-configuration-settings)
 * [How to develop a Component for Democracy OS](https://github.com/DemocracyOS/app/wiki/How-to-Component-at-DemocracyOS)
 * [How to deploy a new release](https://github.com/DemocracyOS/app/wiki/How-to-deploy-a-new-release)
