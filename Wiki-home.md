@@ -1,4 +1,4 @@
-Welcome to the DemocracyOS development wiki!
+Welcome to the DemocracyOS wiki!
 
 Here you'll find descriptions for open development efforts as well as some useful how-tos
 
