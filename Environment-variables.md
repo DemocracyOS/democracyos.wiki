@@ -21,7 +21,7 @@ Alternatively, settings are obtained from your OS's environment variables.
 * `PROTOCOL`: _http/https_ which base protocol is to be considered when building application URLs. Usually `http`.
 * `PUBLIC_PORT`: port where the application is listening. If left empty (but defined), it will default to `80`.
 * `RSS_ENABLED`: _true/false_ - Whether the `/rss` route is enabled for notifying new `law`s being added to the platform.
-* `STAFF`: emails whose users are allowed to acces the `admin` section. For multiple users, separate emails by comas (e.g.: `"peter@server.com,jane@something.org"`)
+* `STAFF`: emails whose users are allowed to acces the [administration module](https://github.com/DemocracyOS/app/wiki/Admin-module). For multiple users, separate emails by comas (e.g.: `"peter@server.com,jane@something.org"`)
 * `COMMENTS_PER_PAGE`: number of arguments (i.e.: comments) per page. `0` means no paging.
 
 The following environment settings are **optional**:
