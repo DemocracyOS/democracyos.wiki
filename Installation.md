@@ -18,6 +18,10 @@
 2. Configure your [environment varialbes](https://github.com/DemocracyOS/app/wiki/Environment-variables) for your production enviroment; the most important being `NODE_ENV` set to `production`.
 3. **Launching the application:** Set MongoDB as a service and run `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js` from the project's path on startup.
 
+## Sample data
+In order for your environment to work properly, you *will* need some sample data. This can be achieved by either of these approaches:
+* Manually [load sample fixtures](https://github.com/DemocracyOS/app/wiki/Load-fixtures) bundled with DemocracyOS.
+* Setup and access the [administration module](https://github.com/DemocracyOS/app/wiki/Admin-module].
 
 ### Specific OS notes
 * Check [this very detailed guide](https://github.com/okfn-brasil/democracyos/wiki/Install) if on Ubuntu 10 LTS.
