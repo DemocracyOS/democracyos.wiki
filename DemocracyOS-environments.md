@@ -1,15 +1,7 @@
 ### Production
+Heroku app name: demo-democracyos
+URL: http://demo.democracyos.org
 
-Heroku app name: democraciaenred
-
-URL: http://democraciaenred.org
-
-### Deprecated production
-
-Heroku app name: democracyos-pdr
-
-### Staging
-
+### Testing
 Heroku app name: democraciaos-test
-
 URL: http://democraciaos-test.herokuapp.com
