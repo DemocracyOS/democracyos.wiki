@@ -19,7 +19,7 @@ However, for all those non-developers out there, this won't suffice. Luckily, th
 * A `law` has to be published from the admin module before it shows on DemocracyOS.
 * A `law`'s summary, as well as its `clauses` can hold HTML. This is useful for embedding links, images, videos and whatnot to a `law`'s content. Do consider the [responsiveness](http://en.wikipedia.org/wiki/Responsive_web_design) of your additional HTML code.
 
-* Multiple `citizen`s may be authorized to access the administration module by adding their emails to the `STAFF` env variabiable, separated by a comma (e.g.: `someone@mail.com,another@box.sk`). If you're using a [configuration file](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files), the `STAFF` setting should be set as a JSON holding these emails (e.g.: `STAFF: ["someone@mail.com", "another@box.sk"]`).
+* Multiple `citizen`s may be authorized to access the administration module by adding their emails to the `STAFF` env variable, separated by a comma (e.g.: `someone@mail.com,another@box.sk`). If you're using a [configuration file](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files), the `STAFF` setting should be set as a JSON holding these emails (e.g.: `STAFF: ["someone@mail.com", "another@box.sk"]`).
 
 ####HTML edition for uploading laws and articles in DemocracyOS
 
