@@ -11,9 +11,24 @@ This can all be done through standard database querying as shown in the [loading
 
 However, for all those non-developers out there, this won't suffice. Luckily, there's an administration module for authorized `citizen`s to manage the site's content without them knowing code at all (though knowing some HTML will help).
 
-## Useful stuff
+[Tutorial] (https://www.youtube.com/watch?v=wpVyYYSlRIk&feature=youtu.be): How to use the admin
 
+## Useful stuff
+ 
 * A `law` has to be created before you can add `clause`s to it.
 * A `law` has to be published from the admin module before it shows on DemocracyOS.
 * A `law`'s summary, as well as its `clauses` can hold HTML. This is useful for embedding links, images, videos and whatnot to a `law`'s content. Do consider the [responsiveness](http://en.wikipedia.org/wiki/Responsive_web_design) of your additional HTML code.
+
 * Multiple `citizen`s may be authorized to access the administration module by adding their emails to the `STAFF` env variabiable, separated by a comma (e.g.: `someone@mail.com,another@box.sk`). If you're using a [configuration file](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files), the `STAFF` setting should be set as a JSON holding these emails (e.g.: `STAFF: ["someone@mail.com", "another@box.sk"]`).
+
+####HTML edition for uploading laws and articles in DemocracyOS
+
+`<strong> bold type </strong>`
+
+`<i> italics </i>`
+
+`<img src= “http://www.mediawow.co.uk/wp/wp-content/uploads/2014/01/net-neutrality.jpg”>`<br>
+The image URL always goes between quotation marks
+
+`<br> → line break`
+`<br> <br> → double line break`
