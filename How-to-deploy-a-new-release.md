@@ -6,7 +6,7 @@ or
 ```
 git checkout development
 ```
-Then create a new branch with a descriptive name of the release, like `fix/law-comments` or `add/some-new-feature or `release-X.Y.Z`
+Then create a new branch with a descriptive name of the release, like `fix/law-comments` or `add/some-new-feature` or `release-X.Y.Z`
 ```
 git checkout -b `release-X.Y.Z`
 ```
