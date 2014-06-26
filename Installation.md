@@ -1,27 +1,60 @@
-### Requirements
-* [MongoDB](http://www.mongodb.org/downloads)
-* [NodeJS & NPM](http://nodejs.org/download)
-* [Git](http://git-scm.com/downloads) - If you're on github and don't have `git`, [you're doing it wrong](http://knowyourmeme.com/memes/youre-doing-it-wrong).
-* [Make](http://www.gnu.org/software/make/)
+# Installation
 
-##### Notes:
-* Running in a windows environment is not currently supported. If you know [docker](https://www.docker.io/) or [vagrant](http://www.vagrantup.com/) lend us a hand and [PR](http://help.github.com/articles/using-pull-requests) a fix :)
-* Check your [environment varialbes](https://github.com/DemocracyOS/app/wiki/Environment-variables) and read  [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files) if something's not working.
+This is a quick reference to get DemocracyOS up and running on your local machine.
 
-## Developers (Unix and OS/X)
-1. **Downloading:** [Fork and/or clone](http://help.github.com/articles/fork-a-repo) or even just download this repository.
-2. **Launching the application:** Run `make` from this project's path.
+- [Requirements](#requirements)
+  - [Notes](#notes)
+- [Install](#install)
+  - [Unix and OS/X](#unix and os/x)
+- [Running](#running)
+  - [Running in a production environment](#running in a production environment)
+  - [OS specifics](#os specifics)
+- [Loading sample data](#loading sample data)
 
-## Production server
-1. **Downloading:** [Fork and/or clone](http://help.github.com/articles/fork-a-repo) or even just download this repository.
-2. Configure your [environment varialbes](https://github.com/DemocracyOS/app/wiki/Environment-variables) for your production enviroment; the most important being `NODE_ENV` set to `production`.
-3. **Launching the application:** Set MongoDB as a service and run `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js` from the project's path on startup.
+## Requirements
 
-#### Specific OS notes
-* Check [this very detailed guide](https://github.com/okfn-brasil/democracyos/wiki/Install) if on Ubuntu 10 LTS.
-* On Ubuntu 13 and 14, or lower, install the package `node-legacy` for NodeJS.
+To get started with DemocracyOS, you will need to have installed:
 
-## Sample data
+* [MongoDB](http://www.mongodb.org/downloads) open-source document database.
+* [NodeJS & NPM](http://nodejs.org/download) platform.
+* [Git](http://git-scm.com/downloads) distributed version control system. If you're on github and don't have `git`, [you're doing it wrong](http://knowyourmeme.com/memes/youre-doing-it-wrong).
+* [Make](http://www.gnu.org/software/make/) build automation utility.
+
+### Notes
+
+Running on Windows environment is not currently supported. If you happen to be familiar with [Docker](https://www.docker.io/) or [Vagrant](http://www.vagrantup.com/), please lend us a hand and submit a [PR](http://help.github.com/articles/using-pull-requests) so we can collaborate on a solution for this.
+
+Finally, check your [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables) and read [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files) if something is not working properly.
+
+## Install
+
+### Unix and OS/X
+
+- [Fork](http://help.github.com/articles/fork-a-repo) or download this repository.
+- `cd` to the project's location, and from the root path, run `make`. 
+
+## Running
+
+Once DemocracyOS components and dependencies are installed, you can start the application like this:
+
+`make run`
+
+Take a look at the Makefile for more information about the possible tasks you can run.
+
+### Running in a production environment
+
+- Configure your environment variables for production; specifically, set `NODE_ENV` to `production`.
+- Set your MongoDB instance to run as a service
+- From the project's root path, run:
+    `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js`
+
+### OS specifics
+
+* Check [this very detailed guide](https://github.com/okfn-brasil/democracyos/wiki/Install) if you're on Ubuntu 10 LTS.
+* On Ubuntu 14/13/lower, install the package `node-legacy` for NodeJS.
+
+## Loading sample data
+
 In order for your environment to work properly, you *will* need some sample data. This can be achieved by either of these approaches:
 * Manually [load sample fixtures](https://github.com/DemocracyOS/app/wiki/Load-fixtures) bundled with DemocracyOS.
 * Setup and access the [administration module](https://github.com/DemocracyOS/app/wiki/Admin-module).
