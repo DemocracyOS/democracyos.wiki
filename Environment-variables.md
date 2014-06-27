@@ -31,7 +31,7 @@ The following environment settings are **optional**:
 * `SOCIALSHARE_SITE_NAME`: site name for social network card.
 * `SOCIALSHARE_TWITTER_USERNAME`: twitter handle to redirect to when sharing in twitter
 
-Introduced on `DemocracyOS v0.7.0`, more **optional** environment settings:
+Introduced on `DemocracyOS v0.7.0`, more **required** environment settings:
 * `FAQ_ENABLED`: `true` or `false`
 * `TERMS_OF_SERVICE_ENABLED`: `true` or `false`
 * `PRIVACY_POLICY_ENABLED`: `true` or `false`
