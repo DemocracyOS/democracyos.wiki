@@ -1,6 +1,6 @@
 Welcome to the DemocracyOS wiki!
 
-Here you'll find descriptions for open development efforts as well as some useful how-tos
+Here you'll find descriptions for open development efforts as well as some useful how-tos. Feel free to edit/collaborate with whatever you think helps.
 
 ### How-tos
 * [Install DemocracyOS](https://github.com/DemocracyOS/app/wiki/Installation) (start here!)
