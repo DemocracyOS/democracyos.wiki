@@ -32,9 +32,11 @@ The following environment settings are **optional**:
 * `SOCIALSHARE_TWITTER_USERNAME`: twitter handle to redirect to when sharing in twitter
 
 Introduced on `DemocracyOS v0.7.0`, more **optional** environment settings:
-* `FAQ_ENABLED`: `true` or `empty string` as false
-* `TERMS_OF_SERVICE_ENABLED`: `true` or `empty string` as false
-* `PRIVACY_POLICY_ENABLED`: `true` or `empty string` as false
-* `GLOSSARY_ENABLED`: `true` or `empty string` as false
+* `FAQ`: `true` or `false`
+* `TERMS_OF_SERVICE`: `true` or `false`
+* `PRIVACY_POLICY`: `true` or `false`
+* `GLOSSARY`: `true` or `false`
+
+Previously to v0.7.4 these environment variables where called `FAQ_ENABLED`, `TERMS_OF_SERVICE_ENABLED`, `PRIVACY_POLICY_ENABLED`, `GLOSSARY_ENABLED`.
 
 These are used to show (or not) a help page on each topic based on `faq.md`, `tos.md` and `pp.md` files located on each `help-*` component respectively (`help-faq`, `help-tos` and `help-pp`).
