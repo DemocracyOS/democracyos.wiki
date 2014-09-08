@@ -19,7 +19,7 @@ Here you'll find descriptions for open development efforts as well as some usefu
 ### Migrating
 * [From 0.3.x to 0.4.x](https://github.com/DemocracyOS/app/wiki/Migrating-from-0.3.x-to-0.4.x)
 * [From all previous up to 0.7.5](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.7.x)
-* [From all previous to +0.7.6](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.7.6)
+* [From all previous to +0.7.6](https://github.com/DemocracyOS/app/wiki/Migrating-to--0.7.6)
 
 ### Potpourri
 * [Wishlist & Must include](https://github.com/DemocracyOS/app/wiki/Wish-list-&-Must-include)
