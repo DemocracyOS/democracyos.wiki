@@ -10,6 +10,7 @@ The app should be running
 ```
 ➜  example-democracyos git:(master) heroku apps:create example-democracyos
 ➜  example-democracyos git:(master) heroku addons:add mongohq:sandbox
+➜  example-democracyos git:(master) heroku config:set MONGO_URL=`heroku config:get MONGOHQ_URL`
 ➜  example-democracyos git:(master) heroku addons:add mandrill:starter
 ```
 
