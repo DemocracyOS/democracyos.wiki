@@ -5,3 +5,9 @@
 5. Push the code with `git push heroku master`. Always push to the heroku's master branch for the changes to take effect.
 
 The app should be running
+
+**TL;DR (or I'll do it from the command line)**
+```
+➜  example-democracyos git:(master) heroku apps:create example-democracyos
+➜  example-democracyos git:(master) heroku addons:add mongohq:sandbox
+```
