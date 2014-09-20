@@ -8,13 +8,14 @@ The app should be running
 
 **TL;DR (or I'll do it from the command line)**
 ```
-➜  example-democracyos git:(master) heroku apps:create example-democracyos
-➜  example-democracyos git:(master) heroku addons:add mongohq:sandbox
-➜  example-democracyos git:(master) heroku config:set MONGO_URL=`heroku config:get MONGOHQ_URL`
-➜  example-democracyos git:(master) heroku addons:add mandrill:starter
+➜  eg git:(master) heroku apps:create example-democracyos
+➜  eg git:(master) heroku addons:add mongohq:sandbox
+➜  eg git:(master) heroku config:set MONGO_URL=`heroku config:get MONGOHQ_URL`
+➜  eg git:(master) heroku addons:add mandrill:starter
+➜  eg git:(master) heroku config:set NODE_ENV=production NODE_PATH=.
 ```
 
 [IF version >= 0.7.6](https://github.com/DemocracyOS/app/wiki/Migrating-to--0.7.6)
 ```
-➜  example-democracyos git:(master) heroku config:set GITHUB_USERNAME=rodowi GITHUB_PASSWORD=31337
+➜  eg git:(master) heroku config:set GITHUB_USERNAME=rodowi GITHUB_PASSWORD=31337
 ```
