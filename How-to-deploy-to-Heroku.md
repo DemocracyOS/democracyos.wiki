@@ -10,4 +10,10 @@ The app should be running
 ```
 ➜  example-democracyos git:(master) heroku apps:create example-democracyos
 ➜  example-democracyos git:(master) heroku addons:add mongohq:sandbox
+➜  example-democracyos git:(master) heroku addons:add mandrill:starter
+```
+
+[IF version >= 0.7.6](https://github.com/DemocracyOS/app/wiki/Migrating-to--0.7.6)
+```
+➜  example-democracyos git:(master) heroku config:set GITHUB_USERNAME=rodowi GITHUB_PASSWORD=31337
 ```
