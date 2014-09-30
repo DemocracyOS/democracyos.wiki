@@ -1,4 +1,4 @@
-Releases must be performed from the master or the development branch exclusively, so first thing to do should be:
+Releases must be started from the master or the development branch exclusively. Hotfixes should start from `master` while new features should always come from `development`. So, first thing to do should be:
 ```
 git checkout master
 ```
@@ -30,7 +30,7 @@ git push
 ```
 If you want to deploy to some environment, at this point do:
 ```
-git push production master
+git push my-environment master
 ```
 Then take this new branch into development as well:
 ```
