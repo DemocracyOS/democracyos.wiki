@@ -6,7 +6,7 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [Install DemocracyOS](https://github.com/DemocracyOS/app/wiki/Installation) (start here!)
 * [How to add configuration settings](https://github.com/DemocracyOS/app/wiki/How-to-add-configuration-settings)
 * [How to develop a Component for Democracy OS](https://github.com/DemocracyOS/app/wiki/How-to-Component-at-DemocracyOS)
-* [How to deploy a new release](https://github.com/DemocracyOS/app/wiki/How-to-deploy-a-new-release)
+* [How to release a new version](https://github.com/DemocracyOS/app/wiki/How-to-release-a-new-version-of-DemocracyOS)
 * [How to deploy to Heroku](https://github.com/DemocracyOS/app/wiki/How-to-deploy-to-Heroku)
 
 ### About
