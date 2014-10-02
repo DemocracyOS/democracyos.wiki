@@ -27,6 +27,7 @@ Alternatively, settings are obtained from your OS's environment variables.
 * `GITHUB_PASSWORD`: GitHub token. 
 
 The following environment settings are **optional**:
+* `BASIC_USERNAME` and `BASIC_PASSWORD`: username and password for protecting your deployment through [Basic Auth](http://en.wikipedia.org/wiki/Basic_access_authentication)
 * `SOCIALSHARE_DOMAIN`: domain for social network sharing.
 * `SOCIALSHARE_IMAGE`: URL to the social network card thumbnail. 200x200 px recommended.
 * `SOCIALSHARE_SITE_DESCRIPTION`: description for social network card.
