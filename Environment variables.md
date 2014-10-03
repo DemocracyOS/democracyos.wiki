@@ -21,7 +21,7 @@ Alternatively, settings are obtained from your OS's environment variables.
 * `PROTOCOL`: _http/https_ which base protocol is to be considered when building application URLs. Usually `http`.
 * `PUBLIC_PORT`: port where the application is listening. If left empty (but defined), it will default to `80`.
 * `RSS_ENABLED`: _true/false_ - Whether the `/rss` route is enabled for notifying new `law`s being added to the platform.
-* `STAFF`: emails whose users are allowed to acces the [administration module](https://github.com/DemocracyOS/app/wiki/Admin-module). For multiple users, separate emails by comas (e.g.: `"peter@server.com,jane@something.org"`)
+* `STAFF`: emails whose users are allowed to acces the [administration module](https://github.com/DemocracyOS/app/wiki/Admin-module). For multiple users, separate emails by comas (e.g.: `"peter@server.com,jane@something.org"`). Please note that this **does not** create accounts for the given emails in DemocracyOS; admins should signup the same way as other users do before being able to access the admin module.
 * `COMMENTS_PER_PAGE`: number of arguments (i.e.: comments) per page. `0` means no paging.
 * `GITHUB_USERNAME`: GitHub username for created token. (Create your token on [https://github.com/settings/tokens/new](https://github.com/settings/tokens/new))
 * `GITHUB_PASSWORD`: GitHub token. 
