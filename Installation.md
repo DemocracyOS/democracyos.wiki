@@ -41,14 +41,17 @@ Once DemocracyOS components and dependencies are installed, you can start the ap
 
 `make run`
 
-Take a look at the Makefile for more information about the possible tasks you can run.
+Take a look at the [Makefile](https://github.com/DemocracyOS/app/blob/master/Makefile) for more information about the possible tasks you can run.
 
-### Running in a production environment
+### Running in production environment
 
-- Configure your environment variables for production; specifically, set `NODE_ENV` to `production`.
-- Set your MongoDB instance to run as a service
-- From the project's root path, run:
-    `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js`
+1. Configure your [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables) for production; specifically, set `NODE_ENV` to `production` and `NODE_PATH` to `.`.
+2. Set your MongoDB instance to run as a service.
+3. From the project's root path, you need to run:
+  1. `npm install` to install node dependencies.
+  2. `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js` to build and run the app.
+
+If something goes wrong you can always go back to a clean slate running `make clean`. If you're running other node services in the same server and you can't compromise `NODE_PATH` as an env variable, just prepend `NODE_PATH=.` to the build & run command.
 
 ### OS specifics
 
