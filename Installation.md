@@ -60,6 +60,6 @@ If something goes wrong you can always go back to a clean slate running `make cl
 
 ## Loading sample data
 
-In order for your environment to work properly, you *will* need some sample data. This can be achieved by either of these approaches:
+In order for you to see a fully working deployment, you *will* need some sample data. This can be achieved by either of these approaches:
 * Manually [load sample fixtures](https://github.com/DemocracyOS/app/wiki/Load-fixtures) bundled with DemocracyOS.
 * Setup and access the [administration module](https://github.com/DemocracyOS/app/wiki/Admin-module).
