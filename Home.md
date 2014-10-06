@@ -8,6 +8,7 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [How to develop a Component for Democracy OS](https://github.com/DemocracyOS/app/wiki/How-to-Component-at-DemocracyOS)
 * [How to release a new version](https://github.com/DemocracyOS/app/wiki/How-to-release-a-new-version-of-DemocracyOS)
 * [How to deploy to Heroku](https://github.com/DemocracyOS/app/wiki/How-to-deploy-to-Heroku)
+* [How to add new tag images](https://github.com/DemocracyOS/app/wiki/How-to-add-new-tag-images)
 
 ### About
 * [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files)
