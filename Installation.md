@@ -9,7 +9,7 @@ This is a quick reference to get DemocracyOS up and running on your local machin
 - [Running](#running)
   - [Running in a production environment](#running in a production environment)
   - [OS specifics](#os specifics)
-- [Loading sample data](http://github.com/DemocracyOS/app/wiki/Load-fixtures)
+- Load data either through the [admin module](https://github.com/DemocracyOS/app/wiki/Admin-module) or by [loading fixtures](http://github.com/DemocracyOS/app/wiki/Load-fixtures)
 
 ## Requirements
 
