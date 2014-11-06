@@ -1,3 +1,6 @@
+### Requirements
+* [Git Extras](https://github.com/tj/git-extras)
+
 Releases must be started from the master or the development branch exclusively. Hotfixes should start from `master` while new features should always come from `development`. So, first thing to do should be:
 ```
 git checkout master
