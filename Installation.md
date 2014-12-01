@@ -33,7 +33,10 @@ Finally, check your [environment variables](https://github.com/DemocracyOS/app/w
 - [Fork](http://help.github.com/articles/fork-a-repo) or download this repository.
 - `cd` to the project's location
 - Based on the `sample.json` create your own configuration (`cp config/sample.json config/development.json` for default values)
-- From the root path, run `make`. 
+- Make sure MongoDB is running and reachable as configured in `config/development.json.
+- From the root path, run `make`.
+
+*(Note: DemocracyOS uses Component, a frontend package manager and build tool that grabs its dependencies from GitHub repositories. Due a GitHub quota limitation with anonymous requests, you may get a build error when running the initial `make`. If you run into this issue, just follow the instructions from [Component - Required Authentication](https://github.com/component/guide/blob/master/changelogs/1.0.0.md#required-authentication), as instructed in the error logs).*
 
 ## Running
 
