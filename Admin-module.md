@@ -21,6 +21,10 @@ However, for all those non-developers out there, this won't suffice. Luckily, th
 
 * Multiple `citizen`s may be authorized to access the administration module by adding their emails to the `STAFF` env variable, separated by a comma (e.g.: `someone@mail.com,another@box.sk`). If you're using a [configuration file](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files), the `STAFF` setting should be set as a JSON holding these emails (e.g.: `STAFF: ["someone@mail.com", "another@box.sk"]`).
 
+###Known Issues
+
+Creating a `law` with a previously used `Official ID` [will fail silently](https://github.com/DemocracyOS/app/issues/472). Until we fix this please try a different `Official ID` for a new `law` if creation fails.
+
 ####HTML edition for uploading laws and articles in DemocracyOS
 
 `<strong> bold type </strong>`
