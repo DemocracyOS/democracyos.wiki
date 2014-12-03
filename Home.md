@@ -14,6 +14,9 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files)
 * [Config module](https://github.com/DemocracyOS/app/wiki/Config-module)
 
+### Views
+* [BaseView](https://github.com/DemocracyOS/app/wiki/BaseView)
+
 ### Under Development
 * [Notifications](https://github.com/DemocracyOS/app/wiki/Notifications)
 
