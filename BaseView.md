@@ -60,3 +60,48 @@ View.prototype.unbind = function (event, selector, fn, capture) {
   return this.el.off(event, selector, fn, capture);
 };
 ```
+
+#### .appendTo(el)
+
+Appends `this.el` to `el`. Wrapper for `dom#appendTo`
+
+```
+View.prototype.appendTo = function(el) {
+  return this.el.appendTo(el);
+};
+```
+
+#### .refresh()
+
+Empties `this.el` parentNode and renders `this.el` again inside it
+
+```
+View.prototype.refresh = function() {
+  this.wrapper = this.wrapper || this.el[0].parentNode;
+  if (!this.wrapper) return;
+  o(this.wrapper).empty().append(this.render());
+  return this;
+};
+```
+
+#### .replace(el)
+
+Empties `el` and appends `this.el` to it
+
+```
+View.prototype.replace = function(el) {
+  this.wrapper = el;
+  this.emit('replace', o(this.wrapper));
+  return this.refresh();
+};
+```
+
+#### .find(selector, context)
+
+Wrapper for `dom#find(selector, context)`
+
+```
+View.prototype.find = function(selector, context) {
+  return this.el.find(selector, context);
+};
+```
