@@ -16,6 +16,7 @@ Here you'll find descriptions for open development efforts as well as some usefu
 
 ### Views
 * [BaseView](https://github.com/DemocracyOS/app/wiki/BaseView)
+* [FormView](https://github.com/DemocracyOS/app/wiki/BaseFormView)
 
 ### Under Development
 * [Notifications](https://github.com/DemocracyOS/app/wiki/Notifications)
