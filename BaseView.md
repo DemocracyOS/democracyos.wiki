@@ -1,4 +1,4 @@
-# BaseView
+# View
 
 The `View` base class is located under the `lib/view` directory.
 
