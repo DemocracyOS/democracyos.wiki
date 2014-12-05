@@ -13,13 +13,13 @@ _**Remember:** the name **must** match the directory name._
 
 The `view.js` file should contain something like this:
 
-```
+```javascript
 /**
  * Module dependencies.
  */
 
 var dep1 = require('dep1);
-...
+//...etc
 var template = require('./template');
 
 /**
