@@ -4,7 +4,7 @@ The `View` base class is located under the `lib/view` directory.
 
 This class is passed a `template` and the `locals` for that template.
 
-```
+```javascript
 /**
  * Constructor
  */
@@ -25,7 +25,7 @@ It uses [component/inserted](https://github.com/component/inserted) and [compone
 #### .bound(method)
 
 It returns the method already bound to the view or it binds it to the view and then returns it.
-```
+```javascript
 View.prototype.bound = function(method) {
   if (!this._bound[method]) {
     this._bound[method] = this[method].bind(this);
@@ -39,7 +39,7 @@ View.prototype.bound = function(method) {
 
 First it binds the `fn` function to the view (if it's passed as a string) and then binds the DOM event on the `selector` to it.
 
-```
+```javascript
 View.prototype.bind = function (event, selector, fn, capture) {
   if ('string' === typeof(fn)) {
     fn = this.bound(fn);
@@ -52,7 +52,7 @@ View.prototype.bind = function (event, selector, fn, capture) {
 
 It gets the bound function to the view (if passed as a string) and then unbinds it from the view.
 
-```
+```javascript
 View.prototype.unbind = function (event, selector, fn, capture) {
   if ('string' === typeof(fn)) {
     fn = this.bound(fn);
@@ -65,7 +65,7 @@ View.prototype.unbind = function (event, selector, fn, capture) {
 
 Appends `this.el` to `el`. Wrapper for `dom#appendTo`
 
-```
+```javascript
 View.prototype.appendTo = function(el) {
   return this.el.appendTo(el);
 };
@@ -75,7 +75,7 @@ View.prototype.appendTo = function(el) {
 
 Empties `this.el` parentNode and renders `this.el` again inside it
 
-```
+```javascript
 View.prototype.refresh = function() {
   this.wrapper = this.wrapper || this.el[0].parentNode;
   if (!this.wrapper) return;
@@ -88,7 +88,8 @@ View.prototype.refresh = function() {
 
 Empties `el` and appends `this.el` to it
 
-```
+
+```javascript
 View.prototype.replace = function(el) {
   this.wrapper = el;
   this.emit('replace', o(this.wrapper));
@@ -100,7 +101,8 @@ View.prototype.replace = function(el) {
 
 Wrapper for `dom#find(selector, context)`
 
-```
+
+```javascript
 View.prototype.find = function(selector, context) {
   return this.el.find(selector, context);
 };
