@@ -18,7 +18,7 @@ The `view.js` file should contain something like this:
  * Module dependencies.
  */
 
-var dep1 = require('dep1);
+var dep1 = require('dep1');
 //...etc
 var template = require('./template');
 
