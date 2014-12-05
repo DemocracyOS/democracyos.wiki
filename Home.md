@@ -15,8 +15,9 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [Config module](https://github.com/DemocracyOS/app/wiki/Config-module)
 
 ### Views
-* [BaseView](https://github.com/DemocracyOS/app/wiki/BaseView)
-* [FormView](https://github.com/DemocracyOS/app/wiki/BaseFormView)
+* [View](https://github.com/DemocracyOS/app/wiki/View)
+* [FormView](https://github.com/DemocracyOS/app/wiki/FormView)
+* [CustomView](https://github.com/DemocracyOS/app/wiki/CustomView)
 
 ### Under Development
 * [Notifications](https://github.com/DemocracyOS/app/wiki/Notifications)
