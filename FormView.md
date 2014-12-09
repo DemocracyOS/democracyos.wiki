@@ -2,7 +2,7 @@
 
 The `FormView` base class is located under the `lib/form-view` directory.
 
-This class - like [View](https://github.com/DemocracyOS/app/wiki/BaseView) - is passed a `template` and the `locals` for that template.
+This class - like [View](https://github.com/DemocracyOS/app/wiki/View) - is passed a `template` and the `locals` for that template.
 
 ```
 function FormView(template, options) {
