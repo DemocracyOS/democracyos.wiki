@@ -34,7 +34,8 @@ Finally, check your [environment variables](https://github.com/DemocracyOS/app/w
 - `cd` to the project's location
 - Based on the `sample.json` create your own configuration (`cp config/sample.json config/development.json` for default values)
 - Make sure MongoDB is running and reachable as configured in `config/development.json.
-- From the root path, run `make`.
+- Set the enviroment variable `NODE_PATH` with value: `.`.
+- From the root path, run `make`. (where is the Makefile)
 
 *(Note: DemocracyOS uses Component, a frontend package manager and build tool that grabs its dependencies from GitHub repositories. Due a GitHub quota limitation with anonymous requests, you may get a build error when running the initial `make`. If you run into this issue, just follow the instructions from [Component - Required Authentication](https://github.com/component/guide/blob/master/changelogs/1.0.0.md#required-authentication), as instructed in the error logs).*
 
@@ -48,7 +49,7 @@ Take a look at the [Makefile](https://github.com/DemocracyOS/app/blob/master/Mak
 
 ### Running in production environment
 
-1. Configure your [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables) for production; specifically, set `NODE_ENV` to `production` and `NODE_PATH` to `.`.
+1. Configure your [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables) for production; specifically, set `NODE_ENV` to `production`
 2. Set your MongoDB instance to run as a service.
 3. From the project's root path, you need to run:
   1. `npm install` to install node dependencies.
