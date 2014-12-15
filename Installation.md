@@ -36,6 +36,7 @@ Finally, check your [environment variables](https://github.com/DemocracyOS/app/w
 - Make sure MongoDB is running and reachable as configured in `config/development.json`.
 - Set the enviroment variable `NODE_PATH` with value: `.`.
 - From the root path, run `make`. (where is the Makefile)
+- For users behind corporate proxy, its recommended to redirect git clone to https (git config --global url."https://".insteadOf git://) and set properly http and https proxy env
 
 *(Note: DemocracyOS uses Component, a frontend package manager and build tool that grabs its dependencies from GitHub repositories. Due a GitHub quota limitation with anonymous requests, you may get a build error when running the initial `make`. If you run into this issue, just follow the instructions from [Component - Required Authentication](https://github.com/component/guide/blob/master/changelogs/1.0.0.md#required-authentication), as instructed in the error logs).*
 
