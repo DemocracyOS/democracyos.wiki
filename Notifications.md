@@ -1,29 +1,40 @@
-In branch: [notifications](https://github.com/DemocracyOS/app/tree/notifications)
+DemocracyOS manages user notifications through a separate node application, [the Notifier](https://github.com/DemocracyOS/notifier).
 
+The purpose of this is to unload DemocracyOS itself from the hurdle of costly I/O operations and scheduling that are only relevant for notifications, while having a fault-tolerant approach as well (if the notifier fails it may resume notifications in the future, while the main app is still running). You can learn more about the Notifier and what notifications it provides [in its own repo](https://github.com/DemocracyOS/notifier).
 
-# Features
+# Setup
 
-Templates are made in Jade and you can pass variables to them, so it's super flexible about what you can put into them.
+First of all, know where your instance of `notifier` is going to be running. And update your config files accordingly:
 
-For each kind of notification desired, there should be a ```NotificationProvider``` (currently there's only one, for email). The idea is to be able to notify by email, in-app, facebook, socket.io or whatever it is, through the same system.
+```
+"notifications": {
+  "url": "http://notifier.somehost.com:9001/api/events",
+  "token": 123456
+}
+```
 
-Supports instantaneous and scheduled notifications.
+And that's all you need to do.
 
-To add events you just need to update ```notifications.json``` and create a view for them.
+*NOTE:* the contents of `config/sample.json` are the notifier's defaults for a local dev environment, so you needn't change those for a local build.
 
 # Usage
 
-In order to send notifications from anywhere in the app, you should first require the component and call it in the following fashion:
+DemocracyOS communicates with the `notifier` through a small API client, the [notifier-client](https://github.com/DemocracyOS/notifier-client). You can always hit the `notifier` directly through an HTTP call, but we recommend you leverage the existing client as shown.
 
-## Instantaneous notifications
-```javascript
-notify('comment').to(users).withData({ proposal_id: 1234 }).now();
-notify('proposal').to(proposal.author).by('email').now();
-notify('tag').to(users).by(['email', 'facebook']).now();
+In order to send notifications from anywhere in the app (server-side), you should first require the `notifier-client` and call it in the following fashion:
+
+```
+var notifier = require('notifier-client')(config.notifications);
+
+notifier.notify('some-event-name')
+  .to('john@example.com')
+  .withData( someDataObject )
+  .send(function (err, data) {
+    if (err) return fn(err);
+    return fn(null, doc);
+  })
 ```
 
-## Sheduled notifications
-```javascript
-notify('comment').to(users).at('00:42');
-notify('comment').to(users).at('42 * * * *');
-```
+Some events are already supported by `notifier` (you can check which ones [here](https://github.com/DemocracyOS/notifier/tree/master/source/events)). If you want to support custom events for your deployment then please fork `notifier` and customise as needed.
+
+That's all there is to know about `notifier` for using it. If you want to know more or improve the existing feature set, please read more on the [notifier repo](https://github.com/DemocracyOS/notifier)
