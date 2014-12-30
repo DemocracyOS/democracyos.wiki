@@ -6,7 +6,7 @@ The purpose of this is to unload DemocracyOS itself from the hurdle of costly I/
 
 First of all, know where your instance of `notifier` is going to be running. And update your config files accordingly:
 
-```
+```json
 "notifications": {
   "url": "http://notifier.somehost.com:9001/api/events",
   "token": 123456
@@ -23,7 +23,7 @@ DemocracyOS communicates with the `notifier` through a small API client, the [no
 
 In order to send notifications from anywhere in the app (server-side), you should first require the `notifier-client` and call it in the following fashion:
 
-```
+```javascript
 var notifier = require('notifier-client')(config.notifications);
 
 notifier.notify('some-event-name')
