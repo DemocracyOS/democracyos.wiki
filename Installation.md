@@ -1,5 +1,3 @@
-# Installation
-
 This is a quick reference to get DemocracyOS up and running on your local machine.
 
 - [Requirements](#requirements)
