@@ -48,6 +48,8 @@ Once DemocracyOS components and dependencies are installed, you can start the ap
 
 Take a look at the [Makefile](https://github.com/DemocracyOS/app/blob/master/Makefile) for more information about the possible tasks you can run.
 
+You can check the current Democracy OS version running on `http://localhost:3000/api`
+
 ### Running in production environment
 
 1. Configure your [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables) for production; specifically, set `NODE_ENV` to `production`
