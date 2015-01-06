@@ -1,4 +1,4 @@
-This is a quick reference to get DemocracyOS up and running on your local machine.
+This is a quick reference to get DemocracyOS up and running.
 
 - [Requirements](#requirements)
   - [Notes](#notes)
