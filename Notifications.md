@@ -13,6 +13,8 @@ First of all, know where your instance of `notifier` is going to be running. And
 }
 ```
 
+**WARNING**: specifying the `notifier` port is ALWAYS needed, even if it's running on port `80`. We will fix this in future releases but for the time being please take it into account.
+
 And that's all you need to do.
 
 *NOTE:* the contents of `config/sample.json` are the notifier's defaults for a local dev environment, so you needn't change those for a local build.
