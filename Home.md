@@ -1,4 +1,4 @@
-Welcome to the DemocracyOS wiki!!!
+Welcome to the DemocracyOS wiki!!1!one
 
 Here you'll find descriptions for open development efforts as well as some useful how-tos. Feel free to edit/collaborate with whatever you think helps.
 
@@ -9,6 +9,7 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [How to release a new version](https://github.com/DemocracyOS/app/wiki/How-to-release-a-new-version-of-DemocracyOS)
 * [How to deploy to Heroku](https://github.com/DemocracyOS/app/wiki/How-to-deploy-to-Heroku)
 * [How to add new tag images](https://github.com/DemocracyOS/app/wiki/How-to-add-new-tag-images)
+* [How to add a custom language file](https://github.com/DemocracyOS/app/wiki/Add-a-custom-language-file)
 
 ### About
 * [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files)
