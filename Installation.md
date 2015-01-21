@@ -17,6 +17,7 @@ To get started with DemocracyOS, you will need to have installed:
 * [NodeJS & NPM](http://nodejs.org/download) platform.
 * [Git](http://git-scm.com/downloads) distributed version control system. If you're on github and don't have `git`, [you're doing it wrong](http://knowyourmeme.com/memes/youre-doing-it-wrong).
 * [Make](http://www.gnu.org/software/make/) build automation utility.
+* [OpenSSL](https://www.openssl.org/related/binaries.html) in case you want to generate SSL certificates.
 
 ### Notes
 
@@ -47,6 +48,16 @@ Once DemocracyOS components and dependencies are installed, you can start the ap
 Take a look at the [Makefile](https://github.com/DemocracyOS/app/blob/master/Makefile) for more information about the possible tasks you can run.
 
 You can check the current Democracy OS version running on `http://localhost:3000/api`
+
+### Using SSL
+
+In case you want to use SSL in your dev environment, you'll need to have proper certificate files.
+We ship a script that generates the needed files. Just run the following command in the source path:
+```
+NODE_PATH=. node bin/dos-certs
+```
+
+Then modify your configuration file by changing the `protocol` property to `https` and run it normally.
 
 ### Running in production environment
 
