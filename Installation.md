@@ -51,13 +51,29 @@ You can check the current Democracy OS version running on `http://localhost:3000
 
 ### Using SSL
 
-In case you want to use SSL in your dev environment, you'll need to have proper certificate files.
+In case you want to use SSL in your dev environment (it's disabled by default), you'll need to have proper certificate files.
 We ship a script that generates the needed files. Just run the following command in the source path:
 ```
 NODE_PATH=. node bin/dos-certs
 ```
 
 Then modify your configuration file by changing the `protocol` property to `https` and run it normally.
+
+#### A note on using port 443
+
+The default configuration file make the app listens to port 443 to handle SSL connections. In some OSs, a normal user cannot perform this operation, and you are likely to get this error:
+```
+events.js:72
+       throw er; // Unhandled 'error' event
+             ^
+Error: bind EACCES
+   at errnoException (net.js:904:11)
+   at net.js:1072:30
+   at Object.37:1 (cluster.js:594:5)
+[...]
+```
+
+To solve it without being root (that is always a bad idea), you can change the `ssl.port` value in your configuration file to another port, say `4443`.
 
 ### Running in production environment
 
