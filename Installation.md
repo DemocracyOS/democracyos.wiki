@@ -54,7 +54,7 @@ You can check the current Democracy OS version running on `http://localhost:3000
 In case you want to use SSL in your dev environment (it's disabled by default), you'll need to have proper certificate files.
 We ship a script that generates the needed files. Just run the following command in the source path:
 ```
-NODE_PATH=. node bin/dos-certs
+NODE_PATH=. node bin/dos-ssl
 ```
 
 Then modify your configuration file by changing the `protocol` property to `https` and run it normally.
