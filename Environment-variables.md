@@ -21,6 +21,7 @@ DemocracyOS will not run if any of these settings aren't set.
 * `STAFF`: emails whose users are allowed to acces the [administration module](https://github.com/DemocracyOS/app/wiki/Admin-module). For multiple users, separate emails by comas (e.g.: `"peter@server.com,jane@something.org"`). Please note that this **does not** create accounts for the given emails in DemocracyOS; admins should signup the same way as other users do before being able to access the admin module.
 * `RSS_ENABLED`: _true/false_ - Whether the `/rss` route is enabled for notifying new `law`s being added to the platform.
 * `COMMENTS_PER_PAGE`: number of arguments (i.e.: comments) per page. `0` means no paging.
+* `JWT_SECRET`: a string to be used as secret for signing the app's Jason Web Tokens
 
 ### Mandatory but not defined by the config file
 If you don't define these as environment variables, you'll need to define this in your `~/.netrc` file. More about this [here](https://github.com/componentjs/guide/blob/master/component/getting-started.md#configuring-github-access)
@@ -29,7 +30,9 @@ If you don't define these as environment variables, you'll need to define this i
 * `GITHUB_PASSWORD`: GitHub app token.
 
 The following environment settings are **optional**:
+* `HTTPS_PORT` and `HTTPS_REDIRECT_MODE`: port where the `SSL` enabled server should listen and redirections strategy for `HTTP` to `HTTPS` redirection, respectively. Read [our HTTPS wiki page](https://github.com/DemocracyOS/app/wiki/HTTPS) for more information on this.
 * `BASIC_USERNAME` and `BASIC_PASSWORD`: username and password for protecting your deployment through [Basic Auth](http://en.wikipedia.org/wiki/Basic_access_authentication)
+* `MONGO_USERS_URL`: if you would like your users to be stored in a separate database than the rest of your data, then specify the URL here.
 * `LEARN_MORE_URL`: if set, an alert will show with this URL as a target for learning more about your deployment.
 * `SOCIALSHARE_DOMAIN`: domain for social network sharing.
 * `SOCIALSHARE_IMAGE`: URL to the social network card thumbnail. 200x200 px recommended.
