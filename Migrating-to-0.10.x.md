@@ -1,7 +1,7 @@
 Starting with [version 0.10.0](https://github.com/DemocracyOS/app/releases/tag/0.10.0) DemocracyOS supports:
 
 * [`TLS`](http://en.wikipedia.org/wiki/Transport_Layer_Security) encryption via [`HTTPS`](http://en.wikipedia.org/wiki/HTTP_Secure). Learn how to enable `TLS` on [our `HTTPS` wiki page](https://github.com/DemocracyOS/app/wiki/HTTPS).
-* [Jason Web Token](http://jwt.io/)-powered session handling.
+* [JSON Web Token](http://jwt.io/)-powered session handling.
 
 Additionally, we support two new languages:
 * Ukrainian (thanks [@tarasdudar](https://github.com/tarasdudar)!)
