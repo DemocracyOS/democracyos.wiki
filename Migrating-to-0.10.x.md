@@ -24,6 +24,9 @@ There are two ways you can adress this:
   2. Rename the collection with `db.citizens.renameCollection('users')`
   3. ???
   4. Profit!
+
+**REMEMBER** when doing this, to update your `db.aliases` config under your [DemocracyOS/notifier](https://github.com/DemocracyOS/notifier) deployment!
+
 2. Add `{ collection: 'citizens' }` to the `models/user.js` mongoose Schema.
 
 
