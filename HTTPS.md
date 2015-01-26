@@ -42,7 +42,7 @@ DemocracyOS supports `HTTP` to `HTTPS` automatic redirection by default. We do t
 * `azure`: special strategy for if your servers are in the [Microsoft Azure](http://azure.microsoft.com/en-us/) cloud platform.
 * `no-redirect`: performs no redirection at all. Unless you have some other means of redirection or you want the application to be completely unaccessible via `HTTP` requests, you shouldn't use this.
 
-## Development and Self-signed certificates
+## Development and self-signed certificates
 
 You may run a `HTTPS` server using self-signed certificates. These won't do for production environments but are useful for trying out stuff in a development environment.
 
