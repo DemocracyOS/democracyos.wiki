@@ -5,7 +5,7 @@ Starting with [version 0.10.0](https://github.com/DemocracyOS/app/releases/tag/0
 
 Additionally, we support two new languages:
 * Ukrainian (thanks [@tarasdudar](https://github.com/tarasdudar)!)
-* Galician (thanks [@dalareo](https://github.com/dalareo) and [@diegomestizo!)
+* Galician (thanks [@dalareo](https://github.com/dalareo) and [@diegomestizo](https://github.com/diegomestizo)!)
 
 ## BREAKING
 Breaking changes with all previous versions has been introduced:
