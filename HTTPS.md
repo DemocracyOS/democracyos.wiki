@@ -2,7 +2,7 @@ DemocracyOS allows securing client-server communication via [TLS](http://en.wiki
 
 ## Server setup
 
-In order to enable `TLS` you will need the appropriate certificate and public encryption key for the domain where your server will be hosting the application. **THIS ARE NOT THINGS WE CAN PROVIDE FOR YOU**.
+In order to enable `TLS` you will need the appropriate certificate and public encryption key for the domain where your server will be hosting the application. **THESE ARE NOT THINGS WE CAN PROVIDE FOR YOU**.
 
 For information on how to acquire certificates [read this Wikipedia entry](http://en.wikipedia.org/wiki/HTTP_Secure#Acquiring_certificates).
 
