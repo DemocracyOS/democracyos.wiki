@@ -21,11 +21,12 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [CustomView](https://github.com/DemocracyOS/app/wiki/CustomView)
 
 ### Migrating
-* [From 0.3.x to 0.4.x](https://github.com/DemocracyOS/app/wiki/Migrating-from-0.3.x-to-0.4.x)
+* [From all previous to 0.10.0 and up](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.10.x)
+* [From all previous to 0.9.0 and up](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.9.0)
+* [From all previous to 0.8.26 and up](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.8.26)
+* [From all previous to 0.7.6 and up](https://github.com/DemocracyOS/app/wiki/Migrating-to--0.7.6)
 * [From all previous up to 0.7.5](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.7.x)
-* [From all previous to +0.7.6](https://github.com/DemocracyOS/app/wiki/Migrating-to--0.7.6)
-* [From all previous to +0.8.26](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.8.26)
-* [From all previous to +0.9.0](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.9.0)
+* [From 0.3.x to 0.4.x](https://github.com/DemocracyOS/app/wiki/Migrating-from-0.3.x-to-0.4.x)
 
 ### Potpourri
 * [Wishlist & Must include](https://github.com/DemocracyOS/app/wiki/Wish-list-&-Must-include)
