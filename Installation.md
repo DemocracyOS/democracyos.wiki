@@ -21,7 +21,9 @@ To get started with DemocracyOS, you will need to have installed:
 
 ### Notes
 
-Running on Windows environment is not currently supported. If you happen to be familiar with [Docker](https://www.docker.io/) or [Vagrant](http://www.vagrantup.com/), please lend us a hand and submit a [PR](http://help.github.com/articles/using-pull-requests) so we can collaborate on a solution for this.
+DemocracyOS uses [ComponentJS](https://github.com/componentjs/component), a frontend package manager and build tool that grabs its dependencies from GitHub repositories. Due a GitHub quota limitation with anonymous requests, you may get a build error when running the initial `make`. If you run into this issue, just follow the instructions from [Component - Required Authentication](https://github.com/component/guide/blob/master/changelogs/1.0.0.md#required-authentication), as instructed in the error logs). **YOUR CODE WILL NOT BUILD IF YOU DON'T CONFIGURE THIS**
+
+Running on **Windows** environment is not currently supported. If you happen to be familiar with [Docker](https://www.docker.io/) or [Vagrant](http://www.vagrantup.com/), please lend us a hand and submit a [PR](http://help.github.com/articles/using-pull-requests) so we can collaborate on a solution for this.
 
 Finally, check your [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables) and read [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files) if something is not working properly.
 
@@ -36,8 +38,6 @@ Finally, check your [environment variables](https://github.com/DemocracyOS/app/w
 - Set the enviroment variable `NODE_PATH` with value: `.`.
 - From the root path, run `make`. (where is the Makefile)
 - For users behind corporate proxy, its recommended to redirect git clone to https (git config --global url."https://".insteadOf git://) and set properly http and https proxy env
-
-*(Note: DemocracyOS uses Component, a frontend package manager and build tool that grabs its dependencies from GitHub repositories. Due a GitHub quota limitation with anonymous requests, you may get a build error when running the initial `make`. If you run into this issue, just follow the instructions from [Component - Required Authentication](https://github.com/component/guide/blob/master/changelogs/1.0.0.md#required-authentication), as instructed in the error logs).*
 
 ## Running
 
