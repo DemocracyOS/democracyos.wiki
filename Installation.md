@@ -36,7 +36,7 @@ Finally, check your [environment variables](https://github.com/DemocracyOS/app/w
 - Based on the `sample.json` create your own configuration (`cp config/sample.json config/development.json` for default values)
 - Make sure MongoDB is running and reachable as configured in `config/development.json`.
 - Set the enviroment variable `NODE_PATH` with value: `.`.
-- make sure to set GITHUB_USERNAME & GITHUB_PASSWORD according to the follwing guide: https://github.com/componentjs/guide/blob/master/component/getting-started.md#configuring-github-access
+- Make sure to set GITHUB_USERNAME & GITHUB_PASSWORD according to the follwing guide: https://github.com/componentjs/guide/blob/master/component/getting-started.md#configuring-github-access
 - From the root path, run `make`. (where is the Makefile)
 - For users behind corporate proxy, its recommended to redirect git clone to https (git config --global url."https://".insteadOf git://) and set properly http and https proxy env
 
