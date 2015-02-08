@@ -33,6 +33,7 @@ The following environment settings are **optional**:
 * `HTTPS_PORT` and `HTTPS_REDIRECT_MODE`: port where the `HTTPS` enabled server should listen and redirections strategy for `HTTP` to `HTTPS` redirection, respectively. Read [our HTTPS wiki page](https://github.com/DemocracyOS/app/wiki/HTTPS) for more information on this.
 * `BASIC_USERNAME` and `BASIC_PASSWORD`: username and password for protecting your deployment through [Basic Auth](http://en.wikipedia.org/wiki/Basic_access_authentication)
 * `MONGO_USERS_URL`: if you would like your users to be stored in a separate database than the rest of your data, then specify the URL here.
+* `MULTICORE`: whether you'd like the app to fork itself as a different process on each of the available CPU cores in the host machine. Resulting processess will be automatically load-balanced.
 * `LEARN_MORE_URL`: if set, an alert will show with this URL as a target for learning more about your deployment.
 * `SOCIALSHARE_DOMAIN`: domain for social network sharing.
 * `SOCIALSHARE_IMAGE`: URL to the social network card thumbnail. 200x200 px recommended.
