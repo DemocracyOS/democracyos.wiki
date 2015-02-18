@@ -8,6 +8,7 @@ This is a quick reference to get DemocracyOS up and running.
   - [Running in a production environment](#running in a production environment)
   - [OS specifics](#os specifics)
 - Load data either through the [admin module](https://github.com/DemocracyOS/app/wiki/Admin-module) or by [loading fixtures](http://github.com/DemocracyOS/app/wiki/Load-fixtures)
+- [Troubleshooting](#troubleshooting)
 
 ## Requirements
 
@@ -98,3 +99,34 @@ If something goes wrong you can always go back to a clean slate running `make cl
 In order for you to see a fully working deployment, you *will* need some sample data. This can be achieved by either of these approaches:
 * Manually [load sample fixtures](https://github.com/DemocracyOS/app/wiki/Load-fixtures) bundled with DemocracyOS.
 * Setup and access the [administration module](https://github.com/DemocracyOS/app/wiki/Admin-module).
+
+## Troubleshooting
+
+### Random error downloading components
+**Symptom**: You did `make` and randomly got this error while downloading components:
+```
+fatal : no remote found for dependency "<dependency name>". Visit http://component.github.io/troubleshooting for help.
+```
+
+or a *timeout* error.
+
+**Solution**: Refer to this page or do the following:
+
+1. Generate a personal access token [here](https://github.com/settings/applications).
+
+2. Edit or create `~/.netrc` and append the following:
+
+  ```bash
+  machine api.github.org
+    login yourgithublogin
+    password agianthashthatgithubgenerates
+  ```
+
+3. Append the following to `~/.bashrc` and `~/.zshrc` (if exists):
+
+   ```
+export GITHUB_USERNAME="yourgithublogin"
+export GITHUB_PASSWORD="agianthashthatgithubgenerates"
+   ```
+
+4. Restart your computer.
