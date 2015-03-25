@@ -29,12 +29,15 @@ To get started with DemocracyOS, you will need to have installed:
 ### Git Ready
 
 When our system builds it grabs a large number of different dependencies from GitHub, unfortunately GitHub only allows you to grab 60 an hour as an anonymous guest (but 5000 if you are a user). 
+
 1. If you don't have an account you will need to [create one](https://github.com/join)
 2. Then [generate an application token](https://github.com/settings/applications) with the same name as your github username. Keep a copy of the string generated or you'll have to repeat this step.
 3. `sudo gedit ~/.bashrc`
 4. Add the following to the bottom of the file:
-export GITHUB_USERNAME="yourgithubusername"
-export GITHUB_PASSWORD="tokenstringgeneratedbygithub"
+
+> export GITHUB_USERNAME="yourgithubusername"
+
+> export GITHUB_PASSWORD="tokenstringgeneratedbygithub"
 
 ## Install
 1. Navigate to the directory you want to install to, find the latest released version of DemocracyOS
