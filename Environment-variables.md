@@ -9,7 +9,8 @@ DemocracyOS will not run if any of these settings aren't set.
 * `NODE_PATH`: path to the home of the running code. If running `node` from the project's home dir, then set to `.`
 * `HOST`: public accessible URL to your app. Used as base for internal URL building.
 * `PROTOCOL`: base protocol to be considered when building application URLs. `http` or `https` for SSL-enabled servers.
-* `PUBLIC_PORT`: port where the application is listening. If left empty (but defined), it will default to `80`.
+* `PUBLIC_PORT`: port to be considered when building application URLs.
+* `PORT`: port where the application is listening.
 * `LOCALE`: application i18n locale. Check [here](https://github.com/DemocracyOS/app/tree/master/lib/translations/lib) for available language files.
 * `MONGO_URL`: full URL to your [MongoDB](http://www.mongodb.org/) storage solution.
 * `NOTIFICATIONS_URL`: URL to your [notifier](https://github.com/DemocracyOS/notifier) notifications server.
