@@ -83,7 +83,7 @@ To solve it without being root (that is always a bad idea), you can change the `
 
 1. Configure your [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables) for production; specifically, set `NODE_ENV` to `production`
 2. Set your MongoDB instance to run as a service.
-3. Install and Config the [https://github.com/DemocracyOS/app/wiki/Notifications](Notifier Server).
+3. Install and Config the [Notifier Server](https://github.com/DemocracyOS/app/wiki/Notifications).
 4. From the project's root path, you need to run `make` or:
   1. `npm install` to install node dependencies.
   2. `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js` to build and run the app.
