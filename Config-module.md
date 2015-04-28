@@ -3,8 +3,8 @@
 ### Development
 Run `NODE_ENV=development node ./bin/dos-install -c -C` to pre-populate a `config/development.json`. Then edit it with environment's custom settings. 
 
-### Test
-Run `NODE_ENV=test node ./bin/dos-install -c -C` to pre-populate a `config/test.json`. Then edit it with environment's custom settings. 
+### Testing
+Run `NODE_ENV=testing node ./bin/dos-install -c -C` to pre-populate a `config/testing.json`. Then edit it with environment's custom settings. 
 
 ### Production
 Run `NODE_ENV=production node ./bin/dos-install -c -C` to pre-populate a `config/production.json`. Then edit it with environment's custom settings. 
