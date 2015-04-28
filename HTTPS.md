@@ -23,7 +23,7 @@ There are three relevant setting for configuring TLS in your server:
 * Port where the server will listen for incoming `HTTPS` requests.
 * `HTTP` to `HTTPS` redirection strategy.
 
-These settings are dependent on how you're handling your server configuration (either by [config file](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files) or by [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables)). We'll only cover environment variables here since it's the desired approach for production servers; setting this up with a config file should be pretty straightforward by looking at [`config/sample.json`](https://github.com/DemocracyOS/app/blob/master/config/sample.json).
+These settings are dependent on how you're handling your server configuration (either by [config file](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files) or by [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables)). We'll only cover environment variables here since it's the desired approach for production servers; setting this up with a config file should be pretty straightforward by looking at [`config/defaults.json`](https://github.com/DemocracyOS/app/blob/master/config/defaults.json).
 
 ##### Protocol
 
