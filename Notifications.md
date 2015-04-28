@@ -17,7 +17,7 @@ First of all, know where your instance of `notifier` is going to be running. And
 
 And that's all you need to do.
 
-*NOTE:* the contents of `config/sample.json` are the notifier's defaults for a local dev environment, so you needn't change those for a local build.
+*NOTE:* the contents of `config/defaults.json` are the notifier's defaults for a local dev environment, so you needn't change those for a local build.
 
 # Usage
 
