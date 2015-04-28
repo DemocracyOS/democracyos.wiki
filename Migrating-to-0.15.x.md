@@ -12,7 +12,7 @@ Now, you're encouraged to override **only** the values needed, because `/config/
 
 I'd recommend you to delete/backup your `/config/{environment}.json` file and run `make`. It will create a new `/config/{environment}.json` file just for you. Then you can edit it and re-add all the old variables.
 
-## Migrating `ENV`variables
+## Migrating `ENV` variables
 Here's a list of all the environment variables that were changed (`OLD_NAME` => `NEW_NAME`):
 * `EXTERNAL_SIGNIN_URL` => `SIGNIN_URL`
 * `EXTERNAL_SIGNUP_URL` => `SIGNUP_URL`
