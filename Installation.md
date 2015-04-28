@@ -34,9 +34,9 @@ Finally, check your [environment variables](https://github.com/DemocracyOS/app/w
 
 - [Fork](http://help.github.com/articles/fork-a-repo) or download this repository.
 - `cd` to the project's location
-- Based on the `sample.json` create your own configuration (`cp config/sample.json config/development.json` for default values)
+- Based on the `defaults.json` create your own configuration with the values you need to everride (`e.g. config/development.json`)
 - Make sure MongoDB is running and reachable as configured in `config/development.json`.
-- Set the enviroment variable `NODE_PATH` with value: `.`.
+- Set the environment variable `NODE_PATH` with value: `.`.
 - Make sure to set `GITHUB_USERNAME` & `GITHUB_PASSWORD` according to the following [guide](https://github.com/componentjs/guide/blob/master/component/getting-started.md#configuring-github-access)
 - From the root path, run `make`. (where is the Makefile)
 - For users behind corporate proxy, its recommended to redirect git clone to https (git config --global url."https://".insteadOf git://) and set properly http and https proxy env
@@ -86,7 +86,7 @@ To solve it without being root (that is always a bad idea), you can change the `
 3. Install and Config the [Notifier Server](https://github.com/DemocracyOS/app/wiki/Notifications).
 4. From the project's root path, you need to run `make` or:
   1. `npm install` to install node dependencies.
-  2. `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js` to build and run the app.
+  2. `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js` to build and run the app. Don't run as `sudo`.
 
 If something goes wrong you can always go back to a clean slate running `make clean`. If you're running other node services in the same server and you can't compromise `NODE_PATH` as an env variable, just prepend `NODE_PATH=.` to the build & run command.
 
