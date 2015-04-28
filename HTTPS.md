@@ -35,7 +35,7 @@ Set up `HTTPS_PORT` where you want the server to listen for incoming `HTTPS` req
 
 ##### HTTPS enforcement and redirection strategy
 
-DemocracyOS supports `HTTP` to `HTTPS` automatic redirection by default. We do this with [`express-sslify`](https://github.com/florianheinemann/express-sslify). This works by listening for `HTTP` requests on a diffrerent port and re-routing those requests to the secure server. However, depending on you deployment architecture/enviroment, you may want to tweak how redirection works. You can do this by setting the `HTTPS_REDIRECT_MODE` enviroment variable to one of the following values:
+DemocracyOS supports `HTTP` to `HTTPS` automatic redirection by default. We do this with [`express-sslify`](https://github.com/florianheinemann/express-sslify). This works by listening for `HTTP` requests on a diffrerent port and re-routing those requests to the secure server. However, depending on you deployment architecture/enviroment, you may want to tweak how redirection works. You can do this by setting the `HTTPS_REDIRECT` enviroment variable to one of the following values:
 
 * `normal`: performs a plain simple redirection from any `HTTP` request to the same path, but under `HTTPS`. This is the default mode.
 * `reverse-proxy`: this is to allow redirection behind reverse proxies. This is useful when running on platforms such as [Heroku](https://heroku.com/), [Nodejitsu](https://www.nodejitsu.com/), [Joyent](https://www.joyent.com/), etc.
