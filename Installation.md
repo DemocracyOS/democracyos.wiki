@@ -86,7 +86,7 @@ To solve it without being root (that is always a bad idea), you can change the `
 3. Install and Config the [Notifier Server](https://github.com/DemocracyOS/app/wiki/Notifications).
 4. From the project's root path, you need to run `make` or:
   1. `npm install` to install node dependencies.
-  2. `node ./bin/dos-install && node ./bin/dos-config && node ./bin/dos-build && node index.js` to build and run the app. Don't run as `sudo`.
+  2. `node ./bin/dos-install && node ./bin/dos-build && node index.js` to build and run the app. Don't run as `sudo`.
 
 If something goes wrong you can always go back to a clean slate running `make clean`. If you're running other node services in the same server and you can't compromise `NODE_PATH` as an env variable, just prepend `NODE_PATH=.` to the build & run command.
 
