@@ -11,7 +11,7 @@ git checkout development
 ```
 Then create a new branch with a descriptive name of the release, like `fix/law-comments` or `add/some-new-feature` or `release-X.Y.Z`
 ```
-git checkout -b `release-X.Y.Z`
+git checkout -b release-X.Y.Z
 ```
 First thing on that branch is pushing it to origin with `git push -u origin HEAD`.
 Then update the `History.md` file with
