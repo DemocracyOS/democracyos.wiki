@@ -94,7 +94,7 @@ If something goes wrong you can always go back to a clean slate running `make cl
 
 * Check [this very detailed guide](https://github.com/okfn-brasil/democracyos/wiki/Install) if you're on Ubuntu 10 LTS.
 * On Ubuntu 14/13/lower, install the package `node-legacy` for NodeJS.
-* Check [this guide](https://github.com/fonorobert/evoks/wiki/Running-as-a-service) on how to run DemocracyOS as a service.
+* Check [this guide](https://github.com/DemocracyOS/app/wiki/Running-as-a-service) on how to run DemocracyOS as a service.
 
 ## Loading sample data
 
