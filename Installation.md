@@ -3,7 +3,7 @@ This is a quick reference to get DemocracyOS up and running.
 - [Requirements](#requirements)
   - [Notes](#notes)
 - [Install](#install)
-  - [Unix and OS/X](#unix and os/x)
+  - [Unix and OS/X](#unix-and-osx)
 - [Running](#running)
   - [Running in a production environment](#running in a production environment)
   - [OS specifics](#os specifics)
