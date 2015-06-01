@@ -133,3 +133,7 @@ export GITHUB_PASSWORD="agianthashthatgithubgenerates"
    ```
 
 4. Restart your computer.
+
+
+## Let us know!
+Don't forget to email Mair Williams (mairwilliams94 [at] gmail) or Pia Mancini (pia [at] democracyos.org) if you are launching live instances of DemocracyOS so we can help you with communication from our networks. It's also easier for us to let you know about new features and progress if we know who's running the instances.
