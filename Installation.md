@@ -38,6 +38,7 @@ Finally, check your [environment variables](https://github.com/DemocracyOS/app/w
 - Make sure MongoDB is running and reachable as configured in `config/development.json`.
 - Set the environment variable `NODE_PATH` with value: `.`.
 - Make sure to set `GITHUB_USERNAME` & `GITHUB_PASSWORD` according to the following [guide](https://github.com/componentjs/guide/blob/master/component/getting-started.md#configuring-github-access)
+- Install, Config and run the [Notifier Server](https://github.com/DemocracyOS/app/wiki/Notifications).
 - From the root path, run `make`. (where is the Makefile)
 - For users behind corporate proxy, its recommended to redirect git clone to https (git config --global url."https://".insteadOf git://) and set properly http and https proxy env
 
