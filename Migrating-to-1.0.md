@@ -1,6 +1,6 @@
 ## Database scripts
-`summary` field was renamed to `body` ([#901](https://github.com/DemocracyOS/app/issues/901)). For backwards support you have to run:
-```
+`summary` field was renamed to `body` ([#901](https://github.com/DemocracyOS/app/issues/901)). For backwards support you have to run in a MongoDB shell:
+```js
 db.topics
   .find({})
   .snapshot()
