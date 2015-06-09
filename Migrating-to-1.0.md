@@ -1,5 +1,5 @@
 #Migration scripts
-`summary` field was renamed to `body`(#901). For backwards support you have to run:
+`summary` field was renamed to `body` ([#901](https://github.com/DemocracyOS/app/issues/901)). For backwards support you have to run:
 ```
 db.topics
   .find({})
