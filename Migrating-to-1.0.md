@@ -7,5 +7,6 @@ db.topics
   .forEach(function (e) {
     e.body = e.summary;
     delete e.summary;
+    db.topics.save(e);
   });
 ```
