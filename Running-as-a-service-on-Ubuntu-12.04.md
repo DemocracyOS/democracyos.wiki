@@ -85,3 +85,11 @@ After you've done all this, you can start both services like so:
 
 `sudo service democracy start`
 `sudo service notifier start`
+
+#+1 Running multiple instances with apache
+
+You can run multiple instances and balance between them. This way you can update the app without downtime or make sure that traffic doesn't crash your server by running DemocracyOS on multiple servers.
+
+[Here's the guide.](http://fonorobert.me/simple-load-balancing-with-apache/)
+
+On a single server you can have multiple services like `democracy` and `democracy2` and balance between them. This way you can safely restart one of them, then the other and never have a second of downtime.
