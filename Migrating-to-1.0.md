@@ -5,8 +5,13 @@ db.topics
   .find({})
   .snapshot()
   .forEach(function (e) {
-    e.body = e.summary;
-    delete e.summary;
-    db.topics.save(e);
-  });
+    e.body = e.summary
+    delete e.summary
+    db.topics.save(e)
+  })
+
+db.comments
+  .update({ context: 'summary' },
+    { $set: { context: 'body' }}, 
+    { multi: true })
 ```
