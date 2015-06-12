@@ -20,8 +20,7 @@ git changelog --tag x.y.z
 ```
 being `x.y.z` the version number.
 After that, use the same `x.y.z` to update the `package.json` and `component.json` placed at the project root and give a proper styling to `History.md` file (delete the branch merges lines and give the text more expressiveness. 
-Add these changes with `git add . -p` to review each line and then do a commit `git commit -m "Release X.Y.Z"`
-To perform the release, do:
+Add these changes with `git add . -p` to review each line. To perform the release, do:
 ```
 git release x.y.z
 ```
