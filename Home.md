@@ -33,3 +33,4 @@ Here you'll find descriptions for open development efforts as well as some usefu
 
 ### Potpourri
 * [Wishlist & Must include](https://github.com/DemocracyOS/app/wiki/Wish-list-&-Must-include)
+* [DOS Translate Tool](https://github.com/DemocracyOS/app/wiki/DOS-Translate-Tool)
