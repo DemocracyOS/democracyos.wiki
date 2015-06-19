@@ -22,7 +22,6 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [CustomView](https://github.com/DemocracyOS/app/wiki/CustomView)
 
 ### Migrating
-* [From all previous to 1.0 and up](https://github.com/DemocracyOS/app/wiki/Migrating-to-1.0)
 * [From all previous to 0.15.0 and up](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.15.x)
 * [From all previous to 0.10.0 and up](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.10.x)
 * [From all previous to 0.9.0 and up](https://github.com/DemocracyOS/app/wiki/Migrating-to-0.9.0)
