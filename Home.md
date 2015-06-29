@@ -11,6 +11,7 @@ Here you'll find descriptions for open development efforts as well as some usefu
 * [How to run as a service on Ubuntu 12.04](https://github.com/DemocracyOS/app/wiki/Running-as-a-service-on-Ubuntu-12.04)
 * [How to add new tag images](https://github.com/DemocracyOS/app/wiki/How-to-add-new-tag-images)
 * [How to add a custom language file](https://github.com/DemocracyOS/app/wiki/Add-a-custom-language-file)
+* [How to configure Facebook Singin/Singup](https://github.com/DemocracyOS/app/wiki/Facebook-Signin-Signup)
 
 ### About
 * [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files)
