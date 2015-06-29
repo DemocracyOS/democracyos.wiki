@@ -1,4 +1,11 @@
 ## Database scripts
+### Rename collection `laws` to `topics`
+In a MongoDB shell please type the following:
+```
+db.laws.renameCollection('topics')
+```
+
+### Rename field `summary` to `body`(not applicable)
 `summary` field was renamed to `body` ([#901](https://github.com/DemocracyOS/app/issues/901)). For backwards support you have to run in a MongoDB shell:
 ```js
 db.topics
