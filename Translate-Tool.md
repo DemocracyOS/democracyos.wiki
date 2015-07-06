@@ -1,4 +1,4 @@
-# .bin/dos-translate
+# dos-translate
 It's a little tool/command to help us maintain translations files. It allows to automatically translate json files using Google Translate API, list missing keys, sort the files, etc...
 
 ### Usage
