@@ -19,7 +19,7 @@ The app should be running
 ➜  eg git:(master) heroku config:set GITHUB_USERNAME=your-github-username GITHUB_PASSWORD=your-github-api-token
 ```
 
-***Note:*** ```heroku add ons:add mongolab``` sets environment variable MONGO_URI, but MONGO_URL is required.
+***Note:*** ```heroku add ons:add mongolab``` sets environment variable ```MONGO_URI```, but ```MONGO_URL``` is required.
 
-Run ```heroku config``` to see your MONGO_URI, and then ```heroku config:set MONGO_URL=<what your MONGO_URI was>```
+Run ```heroku config``` to see your ```MONGO_URI```, and then ```heroku config:set MONGO_URL=<what your MONGO_URI was>```
 
