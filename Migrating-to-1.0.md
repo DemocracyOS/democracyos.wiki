@@ -16,9 +16,17 @@ db.topics
     delete e.summary
     db.topics.save(e)
   })
+```
 
+### Update comments
+```js
 db.comments
   .update({ context: 'summary' },
-    { $set: { context: 'body' }}, 
+    { $set: { context: 'body' } }, 
+    { multi: true })
+
+db.comments
+  .update({ context: 'law' },
+    { $set: { context: 'topic' } },
     { multi: true })
 ```
