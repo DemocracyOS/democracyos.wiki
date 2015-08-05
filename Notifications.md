@@ -1,14 +1,14 @@
-DemocracyOS manages user notifications through a separate node application, [the Notifier](https://github.com/DemocracyOS/notifier).
+DemocracyOS manages user notifications through a separate node application, [the Notifier server](https://github.com/DemocracyOS/notifier-server).
 
-The purpose of this is to unload DemocracyOS itself from the hurdle of costly I/O operations and scheduling that are only relevant for notifications, while having a fault-tolerant approach as well (if the notifier fails it may resume notifications in the future, while the main app is still running). You can learn more about the Notifier and what notifications it provides [in its own repo](https://github.com/DemocracyOS/notifier).
+The purpose of this is to unload DemocracyOS itself from the hurdle of costly I/O operations and scheduling that are only relevant for notifications, while having a fault-tolerant approach as well (if the notifier fails it may resume notifications in the future, while the main app is still running). You can learn more about the Notifier and what notifications it provides [in its own repo](https://github.com/DemocracyOS/notifier-server).
 
 # Setup
 
-First of all, know where your instance of `notifier` is going to be running. And update your config files accordingly:
+First of all, know where your instance of `notifier-server` is going to be running. And update your config files accordingly:
 
 ```json
 "notifications": {
-  "url": "http://notifier.somehost.com:9001/api/events",
+  "url": "http://notifier-server.somehost.com:9001/api/events",
   "token": 123456
 }
 ```
