@@ -14,7 +14,7 @@ To get started with DemocracyOS, you will need to have installed:
 6. `sudo chown enteryourusername /data/db -R` _(change the permissions so you can write to it, your username by default is right there in the terminal before the @ symbol)_
 
 **[NodeJS & NPM](http://nodejs.org/download) platform.**
-1. `sudo apt-get install nodejs` (This should be fine as long as you don't have the other node package, if you run into issues install node-legacy )
+1. `sudo apt-get install nodejs npm` (This should be fine as long as you don't have the other node package, if you run into issues install node-legacy )
 2. `sudo ln -s /usr/bin/nodejs /usr/bin/node` _(sets up a symbolic link so make finds node)_
 
 **[Git](http://git-scm.com/downloads) distributed version control system to get**
