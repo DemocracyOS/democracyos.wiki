@@ -7,3 +7,9 @@ In order to rename it, run the following scripts in your mongo console:
 ```
 db.citizens.renameCollection('users');
 ```
+
+We also renamed `laws` to `topics` as they become a more generic thing to discuss, get informed and vote:
+
+```
+db.laws.renameCollection('topics');
+```
