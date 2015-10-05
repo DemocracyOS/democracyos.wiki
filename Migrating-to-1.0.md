@@ -1,4 +1,5 @@
 ## Database scripts
+
 ### Rename collection `laws` to `topics`
 In a MongoDB shell please type the following:
 ```
