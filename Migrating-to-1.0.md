@@ -1,5 +1,10 @@
 ## Database scripts
 
+First of all, make sure to do a buckup of your database:
+```
+mongodump -h <host>:<port> -d <db-name> -u <db-user> -p <db-pass> -o <backup-destination-folder>
+```
+
 ### Rename collection `laws` to `topics`
 In a MongoDB shell please type the following:
 ```
