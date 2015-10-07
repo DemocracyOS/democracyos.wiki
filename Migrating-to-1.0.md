@@ -6,12 +6,16 @@ mongodump -h <host>:<port> -d <db-name> -u <db-user> -p <db-pass> -o <backup-des
 ```
 
 ### Rename collection `laws` to `topics`
+
 In a MongoDB shell please type the following:
+
 ```
 db.laws.renameCollection('topics')
 ```
 
 ### Update comments
+In a MongoDB shell:
+
 ```js
 db.comments
   .update({ context: 'summary' },
