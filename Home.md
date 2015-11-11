@@ -1,4 +1,7 @@
-Welcome to the DemocracyOS wiki!
+# DEPRECATED
+_**Notice:** This wiki is being deprecated in favor of http://docs.democracyos.org/._
+
+# Welcome to the DemocracyOS wiki!
 
 Here you'll find descriptions for open development efforts as well as some useful how-tos. Feel free to edit/collaborate with whatever you think helps.
 
