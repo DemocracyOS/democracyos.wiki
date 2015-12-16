@@ -10,6 +10,7 @@ This page is a collection of features DemocracyOS should add in the near future 
 * [Add forum location] (https://github.com/DemocracyOS/democracyos/issues/1104)
 * [Update docs on Views] (https://github.com/DemocracyOS/democracyos/issues/1083)
 * [Update notifier] (https://github.com/DemocracyOS/democracyos/issues/1116)
+* [Docker for Development] (https://github.com/DemocracyOS/democracyos/issues/1078)
 
 ### F.A.Q.
 Frequently Answered Questions page listing some of the following:
