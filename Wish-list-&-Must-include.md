@@ -8,6 +8,7 @@ This page is a collection of features DemocracyOS should add in the near future 
 * [Add Rollbar] (https://github.com/DemocracyOS/democracyos/issues/1118)
 * [Upgrade to Express 4.0] (https://github.com/DemocracyOS/democracyos/issues/1081)
 * [Add forum location] (https://github.com/DemocracyOS/democracyos/issues/1104)
+* [Update docs on Views] (https://github.com/DemocracyOS/democracyos/issues/1083)
 
 ### F.A.Q.
 Frequently Answered Questions page listing some of the following:
