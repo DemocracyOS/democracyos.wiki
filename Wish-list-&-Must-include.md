@@ -12,6 +12,8 @@ This page is a collection of features DemocracyOS should add in the near future 
 * [Update notifier] (https://github.com/DemocracyOS/democracyos/issues/1116)
 * [Docker for Development] (https://github.com/DemocracyOS/democracyos/issues/1078)
 * [Facebook card thumbnail] (https://github.com/DemocracyOS/democracyos/issues/998)
+* [Notifications page improvements](https://github.com/DemocracyOS/democracyos/issues/1163)
+* [Notifications configuration](https://github.com/DemocracyOS/democracyos/issues/1164)
 
 ### F.A.Q.
 Frequently Answered Questions page listing some of the following:
