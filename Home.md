@@ -1,5 +1,5 @@
 # DEPRECATED
-_**Notice:** This wiki is being deprecated in favor of http://docs.democracyos.org/._
+_**Notice:** Except for the [wish list](https://github.com/DemocracyOS/democracyos/wiki/Wish-list-&-Must-include), this wiki is being deprecated in favor of http://docs.democracyos.org/._
 
 # Welcome to the DemocracyOS wiki!
 
