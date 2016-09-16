@@ -29,6 +29,8 @@ Running on **Windows** environment is not currently supported. If you happen to 
 
 Finally, check your [environment variables](https://github.com/DemocracyOS/app/wiki/Environment-variables) and read [Environments and config files](https://github.com/DemocracyOS/app/wiki/Environments-and-config-files) if something is not working properly.
 
+When building [node-gyp](https://github.com/nodejs/node-gyp), make will fail throwing an error about python >= 3.0.0 not being supported. If you run python3 on your system, please pass the following command in your shell: `$ npm config set python /path/to/executable/python2.7`
+
 ## Install
 
 ### Unix and OS/X
