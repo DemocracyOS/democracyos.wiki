@@ -1,1 +1,1 @@
-Visit [our official website](http://democracyos.org) - Developed by [Democracia en Red](http://democraciaenred.org/) and [contributors](https://github.com/DemocracyOS/app/blob/development/CONTRIBUTORS.md) from the world over!
+Visit [our official website](http://democracyos.org) - Developed by [Democracia en Red](http://democraciaenred.org/) and [contributors](https://github.com/DemocracyOS/app/blob/master/CONTRIBUTORS.md) from the world over!
